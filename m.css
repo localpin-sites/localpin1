@@ -30,3 +30,19 @@
 /* 문구 고치기 도구로 바꾼 글자 크기 (휴대폰 --fz-m, PC --fz-p) */
 [data-fz]{zoom:var(--fz-m,1)}
 @media (min-width:601px){[data-fz]{zoom:var(--fz-p,1)}}
+/* 261221: 줄마다 카드가 되는 표를 옆으로 넘기기 */
+@media (max-width:600px){
+  table:has(> tbody.m-tsw){display:block}
+  tbody.m-tsw{padding:2px 2px 6px}
+  tbody.m-tsw > tr{display:block !important;margin:0 !important;align-self:stretch}
+  .hf-tiers.m-sw > .hf-tier{display:block !important;align-self:flex-start}
+  .hf-tiers.m-sw > .hf-tier > .hf-step{min-height:0 !important}
+  .af-flow.m-sw > *{min-height:0}
+  .af-flow.m-sw > *::after{display:none !important}
+}
+@media (max-width:600px){
+  .hf-tiers.m-sw > .hf-tier{opacity:1 !important;transform:none !important}
+  .mt-wrap:has(tbody.m-tsw){border:0 !important;background:none !important;box-shadow:none !important;padding:0 !important;overflow:visible !important}
+  table:has(> tbody.m-tsw){border:0 !important;background:none !important;box-shadow:none !important}
+  tbody.m-tsw > tr{border:1px solid #DCE6DF !important;border-radius:16px !important;background:#fff !important;padding:16px !important;box-shadow:0 6px 18px -12px rgba(20,60,40,.25)}
+}
