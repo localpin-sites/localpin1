@@ -973,3 +973,10 @@ tr.rz{transform:none;clip-path:inset(0 100% 0 0);transition:opacity .6s ease var
  .pm-num.pm-4>div:nth-child(3){border-left:0}
  .pm-note{font-size:11.5px;margin-top:22px}
 }
+/* 261221 실제 제작 3곳 사이트 연결 */
+.pfs-a{display:block;color:inherit;text-decoration:none}
+.pfs-go{display:block;width:max-content;margin:-6px auto 18px;padding:6px 14px;border-radius:99px;background:#EAF5EE;color:#1F6B45;font-size:13px;font-weight:800;transition:background .2s,color .2s}
+.pfs-a:hover .pfs-go{background:#1F6B45;color:#fff}
+@media (max-width:600px){.pfs-go{font-size:12px;margin:-6px auto 14px}}
+@media(max-width:900px){.pcx:not(.pin) .pcx-hint{display:none}}
+@media(max-width:900px){.pcx:not(.pin) .pc-chat{display:none}.pcx:not(.pin) .pv-stage{min-height:250px}}
