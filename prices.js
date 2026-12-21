@@ -17,6 +17,7 @@ window.LP_PRICES = {
   // 구축 패키지 (sum = 따로 할 때 합계)
   placeBlog:  { name: "플레이스 BRANDING + 블로그",  won: 119,  unit: "1회", sum: 138 },
   placeAd:    { name: "플레이스 BRANDING + 검색광고", won: 115, unit: "1회", sum: 128 },
+  searchAdPack: { name: "검색광고 세팅 + 3개월 운영", won: 49, unit: "1회", sum: 58.7 }, // 2026-12-21 대표님 확정: 세팅 29 + 운영 9.9×3 = 58.7 → 49
   webBasic:   { name: "홈페이지 + 플레이스 BASIC",   won: 179,  unit: "1회", from: true, sum: 198 },
   placeHome:  { name: "SIGNATURE (홈페이지 + 플레이스 BRANDING)", won: 199, unit: "1회", from: true, sum: 248 },
   allInOne:   { name: "ALL-IN-ONE (홈페이지 + 플레이스 BRANDING + 블로그)", won: 249, unit: "1회", from: true, sum: 287 },
@@ -55,7 +56,7 @@ window.LP_LIST = { placeBasic: 69, place: 139, blogBuild: 55, homeLight: 139, ho
   Object.assign(L, { placeBlog: a("place", "blogBuild"), placeAd: a("place", "searchAd"), webBasic: a("homeStd", "placeBasic"), placeHome: a("homeStd", "place"),
     allInOne: a("homeStd", "place", "blogBuild"), placeHomeAd: a("homeStd", "place", "searchAd"), allInOneAd: a("homeStd", "place", "blogBuild", "searchAd"),
     allInOnePremium: a("homePremium", "place", "blogBuild", "searchAd"), allInOnePremiumAd: a("homePremium", "place", "blogBuild", "searchAd"),
-    allInOneMaster: a("homeMaster", "place", "blogBuild", "searchAd"), localPremium: Math.round((a("place", "blogBuild", "searchAd") + 70) * 10) / 10, growthHome: a("growth", "homeCare") });
+    allInOneMaster: a("homeMaster", "place", "blogBuild", "searchAd"), localPremium: Math.round((a("place", "blogBuild", "searchAd") + 70) * 10) / 10, growthHome: a("growth", "homeCare"), searchAdPack: Math.round((L.searchAd + L.searchAdCare * 3) * 10) / 10 });
 })(window.LP_LIST);
 window.lpOff = (was, now) => Math.round((1 - now / was) * 100);
 window.LP_FREE = { placeBasicMonths: 1, placeMonths: 3, homeMonths: 1 };
@@ -95,6 +96,7 @@ window.LP_VALUE.homeLight = [["web", "반응형 원페이지 디자인·제작 (
 window.LP_VALUE.homeStd = [["web", "STANDARD 범위 전체 (기획·글·디자인·검색 최적화 SEO·GEO 포함)", "home"]];
 window.LP_VALUE.homePremium = [["web", "STANDARD 범위 전체 (기획·글·디자인·검색 최적화 SEO·GEO 포함)", "home"], ["web", "서브 4페이지 디자인·제작", 1200000], ["search", "검색 최적화(SEO·GEO) 서브 페이지까지 확장 · 과정·서비스별 검색 정보", 400000], ["img", "첫 화면 시안 2종", 300000], ["star", "로고 기본형 1종", 500000], ["doc", "후기·소식 페이지", 200000], ["cal", "수정 2회 추가 · 무상 보완 3개월로 연장", 200000]];
 window.LP_VALUE.homeMaster = [["web", "PREMIUM 범위 전체 (서브 페이지 SEO·GEO 포함)", "homePremium"], ["web", "서브 페이지 추가 (최대 8페이지, 페이지마다 SEO·GEO 설정)", 1500000], ["img", "첫 화면 시안 1종 추가 (총 3종)", 200000], ["chat", "대표 인터뷰 60분과 전체 글 작성", 600000], ["star", "브랜드 키트 (로고 세트·색·글꼴 안내·명함 디자인)", 800000], ["img", "업장 사진 전체 보정·촬영 안내서", 400000], ["cal", "수정 2회 추가 · 무상 보완 6개월로 연장", 300000]];
+window.LP_VALUE.searchAdPack = [["search", "검색광고 세팅 전체", "searchAd"], ["chart", "검색광고 운영 3개월 (매주 점검·월 보고)", 900000]];
 window.LP_VALUE.placeAd = [["star", "플레이스 BRANDING 전체", "place"], ["search", "검색광고 세팅 전체", "searchAd"]];
 window.LP_VALUE.placeBlog = [["star", "플레이스 BRANDING 전체", "place"], ["pen", "블로그 초기 구축 전체", "blogBuild"]];
 window.LP_VALUE.webBasic = [["web", "홈페이지 제작 전체", "home"], ["info", "플레이스 BASIC 전체", "placeBasic"]];

@@ -370,7 +370,7 @@
   <span><a href="https://pf.kakao.com/_gAIDX/chat" target="_blank" rel="noopener">카카오톡 문의 ↗</a> · <a href="https://blog.naver.com/saimdangcare_suwon" target="_blank" rel="noopener">로컬핀 블로그 ↗</a></span>
   <span>네이버, 네이버 플레이스, 스마트플레이스는 네이버㈜의 상표이며, 로컬핀 마케팅은 네이버㈜와 제휴 관계가 없습니다.</span>
 </div></footer>
-<script src="prices.js?v=261221b"></script>
+<script src="prices.js?v=261221c"></script>
 <script>
 const CONFIG = {
   PHONE: "",            // 예: "010-1234-5678"
@@ -399,7 +399,7 @@ const LP = window.LP_PRICES;
 const MONTH_KEYS = ["basic", "growth", "premium"];
 function pickText(t) {
   const has = k => t.includes(k);
-  const direct = ["aioMaster12", "aioPremium6", "allInOneMaster", "allInOnePremiumAd", "allInOnePremium", "growthHome", "searchAdCare", "searchAd", "placeAd", "homeCare", "blog4"].find(has);
+  const direct = ["aioMaster12", "aioPremium6", "allInOneMaster", "allInOnePremiumAd", "allInOnePremium", "growthHome", "searchAdCare", "searchAd", "placeAd", "homeCare", "blog4", "searchAdPack"].find(has);
   if (direct) return `${LP[direct].name} (${lpWon(direct)})`;
   const P = has("place"), PB = has("placeBasic"), H = has("home"), B = has("blog");
   let once = "";

@@ -3342,3 +3342,5 @@ td .lp-off, th .lp-off { margin-left: 3px; padding: 0 4px; font-size: 10.5px; }
 .x-dk .lp-off, .dk .lp-off, .price-card .lp-off { background: #ffde3d; color: #1b2a22; }
 .offer-price small, .sa-price small { display: inline-block; white-space: nowrap; }
 @media (max-width: 600px) { td .lp-was, td .lp-off, th .lp-was, th .lp-off { display: none; } }
+.sa-card .sa-pack{margin:-6px 0 14px;padding:10px 12px;border-radius:12px;background:#EAF6EF;font-size:13.5px;line-height:1.5;color:#1F5A3F;word-break:keep-all}
+.sa-card .sa-pack b{font-size:15px;color:#14171D}.sa-card .sa-pack small{color:#5B6C63}
