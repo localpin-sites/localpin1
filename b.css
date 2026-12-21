@@ -456,3 +456,4 @@ body.lpc-has .detail-rail{bottom:112px}
  .x-solo li b{display:block!important;font-size:13.5px;margin-bottom:1px}
 }
 @media(max-width:900px){.x-solo ul{padding:0!important;margin:0!important}}
+.xm-nm em{white-space:nowrap}

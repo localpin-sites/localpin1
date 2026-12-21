@@ -2,7 +2,7 @@
 (function () {
   if (!window.matchMedia('(max-width: 600px)').matches) return;
   var EXC = '.x-cr-body, form, .faq, details, nav, header, footer, table, svg, .hf-cmp, .rail, .m-hide, [data-m="keep"], .fm, .cart-bar, .chips';
-  function kind(e) { return e.tagName + '|' + (e.classList[0] || ''); }
+  function kind(e) { return e.tagName; } // 261221: 추천 카드처럼 이름(class)이 하나만 달라도 같은 묶음으로 봄
   function run() {
     var all = document.querySelectorAll('main section *, body > section *');
     var picked = [];
