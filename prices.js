@@ -26,15 +26,15 @@ window.LP_PRICES = {
   allInOnePremiumAd: { name: "ALL-IN-ONE PREMIUM (검색광고 세팅 포함)", won: 375, unit: "1회", from: true, sum: 442 },
   allInOneMaster: { name: "ALL-IN-ONE MASTER (홈페이지 MASTER + 플레이스 BRANDING + 블로그 + 검색광고)", won: 469, unit: "1회", from: true, sum: 557 },
   // 기간 패키지 (2026-12-14): 구축 + 운영을 한 번에. sum = 지금 요금으로 따로 할 때 합계
-  aioPremium6: { name: "ALL-IN-ONE PREMIUM 6개월 (PREMIUM 구축 + 6개월 운영)", won: 529, unit: "1회", from: true, sum: 665.5 },
-  aioMaster12: { name: "ALL-IN-ONE MASTER 1년 (MASTER 구축 + 12개월 운영)", won: 790, unit: "1회", from: true, sum: 1035.2 }, // 4~12개월 블로그 글 월 6건(회원 6건 월 20.4만원 기준, 2026-12-14)
+  aioPremium6: { name: "ALL-IN-ONE PREMIUM 6개월 (PREMIUM 구축 + 6개월 운영)", won: 529, unit: "1회", from: true, sum: 668.5 },
+  aioMaster12: { name: "ALL-IN-ONE MASTER 1년 (MASTER 구축 + 12개월 운영)", won: 790, unit: "1회", from: true, sum: 1038.2 }, // 4~12개월 블로그 글 월 6건(회원 6건 월 20.4만원 기준, 2026-12-14)
   localPremium: { name: "LOCAL PREMIUM (플레이스 BRANDING + 블로그 + 검색광고 + 글 4건·첫 달 관리)", won: 189, unit: "1회", sum: 216.9 },
   // 매달: 정기관리
   basic:      { name: "BASIC",   won: 12.9, unit: "월", minMonths: 1 },
   growth:     { name: "GROWTH",  won: 27.9, unit: "월", minMonths: 3 },
   premium:    { name: "PREMIUM", won: 54.9, unit: "월", minMonths: 3 },
   // 단품 월 관리·결합 (블로그 단품 = 콘텐츠 제작 중심, 2026-11-16 확정)
-  homeCare:   { name: "홈페이지 유지관리", won: 3.9,  unit: "월", minMonths: 1 },
+  homeCare:   { name: "홈페이지 유지관리", won: 4.3,  unit: "월", minMonths: 1 },
   searchAdCare: { name: "검색광고 운영",   won: 9.9,  unit: "월", minMonths: 1 },
   blog4:      { name: "블로그 월 4건",     won: 22,   unit: "월", minMonths: 3, step: 3 },
   blog8:      { name: "블로그 월 8건",     won: 34.9, unit: "월", minMonths: 3, step: 3 },
@@ -43,9 +43,9 @@ window.LP_PRICES = {
   blogM4:     { name: "블로그 월 4건 · 회원",  won: 15.9, unit: "월" },
   blogM8:     { name: "블로그 월 8건 · 회원",  won: 24.9, unit: "월" },
   blogM12:    { name: "블로그 월 12건 · 회원", won: 34.9, unit: "월" },
-  memberCap:  { name: "로컬핀 회원 기본 관리 (3개월 이후 4개월차부터, 플레이스 기본·홈페이지·블로그 관리)", won: 6.9, unit: "월", sum: 16.8 },
+  memberCap:  { name: "로컬핀 회원 기본 관리 (3개월 이후 4개월차부터, 플레이스 기본·홈페이지·블로그 관리)", won: 6.9, unit: "월", sum: 17.2 },
   growthHomeMember: { name: "GROWTH + 홈페이지 유지관리 · 로컬핀 회원 (4개월차부터, 글쓰기 별도)", won: 9.9, unit: "월" },
-  growthHome: { name: "GROWTH + 홈페이지 유지관리", won: 28.9, unit: "월", minMonths: 3 }
+  growthHome: { name: "GROWTH + 홈페이지 유지관리", won: 29.9, unit: "월", minMonths: 3 }
 };
 /* 정가 (2026-12-14 대표님 지시: "원래 ○○만원 → 지금 ○○만원"). 단품·월 관리는 정가, 패키지 정가는 구성 상품 정가의 합.
    견적서·계약서에도 같은 정가와 할인을 적어 실제로 쓰는 요금으로 맞춥니다. 기간 패키지는 정가 대신 '따로 할 때 합계(sum)'를 보여 줍니다. */
@@ -83,7 +83,7 @@ window.LP_VALUE = {
   blogBuild: [["pen", "블로그 프로필·배너·메뉴 버튼 세팅", 300000], ["list", "카테고리 구성", 100000], ["search", "고객 질문·키워드 기획", 200000], ["search", "검색 최적화(SEO·GEO) · 제목·소제목·키워드 구조", 200000], ["doc", "초기 콘텐츠 2건 작성", 200000]],
   home: [["search", "AI 지역 검색·경쟁 홈페이지 분석", 300000], ["chat", "브랜드 메시지·신뢰 중심 기획", 500000], ["web", "반응형 원페이지 디자인·제작 (최대 8개 구간)", 1500000], ["info", "모바일 점검·상담 버튼 연결·검색엔진 설정", 300000], ["search", "검색 최적화(SEO·GEO) · 검색 등록·제목·설명·AI 검색용 질문·답변", 800000], ["pen", "공개 전 통합 수정 3회", 200000], ["cal", "납품 후 1개월 보완", 200000]],
   basic: [["info", "플레이스 정보 점검 월 1회", 100000], ["doc", "플레이스 소식 월 1건", 100000], ["list", "간단한 관리 보고", 50000], ["search", "최초 기본 키워드 점검", 50000]],
-  growth: [["info", "플레이스 정보 점검 월 2회·소식 월 2건", 200000], ["pen", "블로그 콘텐츠 월 3건", 300000], ["search", "검색광고 운영 (광고 계정이 있을 때)", 300000], ["img", "브랜드 이미지 월 1건", 100000], ["search", "AI 활용 키워드 분석 월 1회", 100000], ["chat", "상담 연결 점검·개선 제안", 100000], ["chart", "월간 2쪽 PDF 브랜드 브리핑", 150000]],
+  growth: [["info", "플레이스 정보 점검 월 2회·소식 월 2건", 200000], ["pen", "블로그 콘텐츠 월 3건", 300000], ["search", "검색광고 운영·AI 키워드 분석 (광고 계정이 있을 때)", 400000], ["chat", "상담 연결 점검·개선 제안 월 1건", 100000], ["chart", "월간 2쪽 PDF 브랜드 브리핑", 150000]],
   premium: [["info", "플레이스 정보 점검 월 4회·소식 월 4건", 400000], ["pen", "블로그 콘텐츠 월 6건", 600000], ["search", "검색광고 운영 (광고 계정이 있을 때)", 300000], ["img", "브랜드 이미지 월 2건", 200000], ["chat", "상담 연결 점검·개선 제안 월 2건", 150000], ["search", "AI 활용 키워드 분석 월 1회", 100000], ["chart", "분기 경쟁업체 분석·전략 점검", 200000], ["list", "월간 PDF 브랜드 브리핑", 150000]]
 };
 window.LP_VALUE.blog4 = [["pen", "블로그 글 월 4건 주제·원고·발행", 400000], ["img", "글마다 본문 이미지 제작", 80000], ["info", "블로그 기본 상태 확인", 50000], ["chart", "방문자·검색어 월간 요약", 50000]];
