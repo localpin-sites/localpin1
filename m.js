@@ -1,8 +1,21 @@
 /* 휴대폰(600px 이하)에서 세로로 길게 쌓인 카드 묶음을 두 칸 격자나 옆으로 넘기기로 바꿉니다. 261214 */
 (function () {
   if (!window.matchMedia('(max-width: 600px)').matches) return;
-  var EXC = '.pcx, .hf-tiers, .x-cr-body, form, .faq, details, nav, header, footer, table, svg, .hf-cmp, .rail, .m-hide, [data-m="keep"], .fm, .cart-bar, .chips';
-  function kind(e) { return e.tagName; } // 261221: 추천 카드처럼 이름(class)이 하나만 달라도 같은 묶음으로 봄
+  var EXC = '.pcx, .hf-tiers, .x-cr, form, .faq, details, nav, header, footer, table, svg, .hf-cmp, .rail, .m-hide, [data-m="keep"], .fm, .cart-bar, .chips';
+  // 261222: 이름(class) 첫 단어로 같은 카드인지 봄. 추천·강조 표시(hot 등)만 다른 카드는 같은 묶음으로
+  var MOD = /^(hot|on|active|best|rv|rv-in|in|rise|pick|feat|featured|rec|is-.*)$/;
+  // 같은 카드 묶음인지: 태그가 모두 같고, 서로 다른 이름이 둘 이상이면(머리·본문·꼬리 같은 한 상자의 칸) 아님. 강조 카드 한 장만 이름이 다른 건 괜찮음
+  function sameCards(kids) {
+    if (kids.length < 3) return false;
+    var t = kids[0].tagName; if (!kids.every(function (k) { return k.tagName === t; })) return false;
+    var cnt = {}; kids.forEach(function (k) { var c = kind(k); cnt[c] = (cnt[c] || 0) + 1; });
+    var names = Object.keys(cnt); if (names.length === 1) return true;
+    var named = names.filter(function (n) { return !/\.$/.test(n); });
+    if (named.length <= 1) return true;
+    var top = Math.max.apply(null, names.map(function (n) { return cnt[n]; }));
+    return top >= kids.length * 0.8;
+  }
+  function kind(e) { var c = (e.className && e.className.baseVal === undefined ? e.className : '').split(/\s+/).filter(function (x) { return x && !MOD.test(x); }); return e.tagName + '.' + (c[0] || ''); }
   function run() {
     var all = document.querySelectorAll('main section *, body > section *');
     var picked = [];
@@ -12,9 +25,7 @@
       if (picked.some(function (p) { return p.contains(e); })) continue;
       var kids = Array.prototype.filter.call(e.children, function (k) { return k.offsetHeight > 30 && getComputedStyle(k).position !== 'absolute'; });
       if (kids.length < 3) continue;
-      var k0 = kind(kids[0]);
-      var same = kids.filter(function (k) { return kind(k) === k0; }).length;
-      if (same < kids.length * 0.8 || same < 3) continue;
+      if (!sameCards(kids)) continue;
       // 세로로 쌓여 있는지 (모두 같은 왼쪽, 거의 전체 폭)
       var r0 = kids[0].getBoundingClientRect(), cw = e.getBoundingClientRect().width;
       var stacked = kids.every(function (k) { var r = k.getBoundingClientRect(); return Math.abs(r.left - r0.left) < 4 && r.width > cw * 0.8; });

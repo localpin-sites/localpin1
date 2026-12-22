@@ -46,3 +46,9 @@
   table:has(> tbody.m-tsw){border:0 !important;background:none !important;box-shadow:none !important}
   tbody.m-tsw > tr{border:1px solid #DCE6DF !important;border-radius:16px !important;background:#fff !important;padding:16px !important;box-shadow:0 6px 18px -12px rgba(20,60,40,.25)}
 }
+
+/* 261222: 넘기기 칸은 항상 옆으로 밀리게, 칸 안 카드는 등장 효과와 상관없이 항상 보이게 */
+@media (max-width:600px){
+  .m-sw{overflow-x:auto !important;overflow-y:hidden !important;touch-action:pan-x pan-y}
+  .m-sw > *, .m-sw > .rv, .m-sw > .rise{opacity:1 !important;transform:none !important;visibility:visible !important}
+}
