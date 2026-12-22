@@ -21,8 +21,6 @@
   /* 가치 목록은 접고, 합계·가격만 */
   .vk:not(.m-open) .vk-list, .vk:not(.m-open) .vk-note { display: none; }
   .m-vk-btn { display: block; width: 100%; margin: 6px 0 10px; padding: 10px; border: 1px solid #cfe0d6; border-radius: 10px; background: #f3f9f5; color: #17874F; font: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; }
-  /* 메인 비교표는 핵심 4줄만 */
-  .hf-cmp .r:nth-child(n+6) { display: none; }
   /* 상세 안 덜 중요한 덩어리 */
   .hp-anatomy, #cases-place .dsg-teaser, #search-ad .sa-flow { display: none !important; }
 }
@@ -51,4 +49,34 @@
 @media (max-width:600px){
   .m-sw{overflow-x:auto !important;overflow-y:hidden !important;touch-action:pan-x pan-y}
   .m-sw > *, .m-sw > .rv, .m-sw > .rise{opacity:1 !important;transform:none !important;visibility:visible !important}
+}
+
+/* 261222b: 휴대폰에서 보기 힘들던 곳 정리 */
+.x-grp ul{list-style:none;padding-left:0;margin:0}
+.ap-head > span span{display:inline;margin:0;font-size:inherit}
+@media (max-width:600px){
+  .m-sw{padding-top:16px !important}
+  /* 메인 비교표: 머리 줄은 숨기고 8줄을 옆으로 */
+  .hf-cmp[data-m="sw"] > .r.h{display:none !important}
+  #diff .hf-cmp.m-sw,.dk .hf-cmp.m-sw{display:flex !important;border:0 !important;background:none !important;box-shadow:none !important}
+  .hf-cmp.m-sw > .r{border:1px solid rgba(255,255,255,.14) !important;border-radius:16px;overflow:hidden}
+  /* 작업물 카드 3장 */
+  .wk-list.m-sw > .wk{margin:0 !important;align-self:stretch}
+  /* 다섯 분야 단계 */
+  .hf-v.m-sw > li{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:18px !important;background:rgba(255,255,255,.04)}
+  .hf-v.m-sw::before,.hf-v.m-sw::after{display:none !important}
+  /* 홈페이지 상세 월 관리 카드 안 채널 묶음 */
+  .x-cr-body.m-sw{margin-left:-14px !important;margin-right:-14px !important;padding-left:14px !important;padding-right:14px !important}
+  .x-cr-body.m-sw > .x-grp{background:#fff;border:1px solid #DCE6DF !important;border-radius:16px;padding:16px !important}
+  .x-cr-body.m-sw > .x-grp{display:block !important;align-self:flex-start}
+  .x-cr-body.m-sw > .x-grp h4{margin-bottom:12px}
+  .x-cr-body.m-sw > .x-grp ul{display:grid !important;grid-template-columns:1fr !important;gap:8px !important}
+  /* 플레이스 세팅 전·후: 제목·화살표 빼고 두 화면만 넘기기 */
+  .bs-compare > .bs-ctitle,.bs-compare > .bs-arrow{display:none !important}
+  .bs-compare > .bs-phone{flex:0 0 84% !important;max-width:84%;scroll-snap-align:center}
+  /* 제작 과정 미리보기: 위부터 채우기 */
+  .pcx:not(.pin) .pv-v{align-items:flex-start}
+  .pcx:not(.pin) .pv-stage{flex:none !important;height:330px;min-height:0 !important}
+  /* 작은 단계 카드 넘기기 */
+  .do-grid.m-sw > *{min-height:0}
 }
