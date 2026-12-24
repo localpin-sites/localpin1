@@ -273,7 +273,7 @@ function render() {
           <div><dt>문의하신 분</dt><dd>${esc(l.who || "-")}</dd></div>
           <div><dt>업종</dt><dd>${esc(l.category || "-")}</dd></div>
           <div><dt>지역</dt><dd>${esc(l.area || "-")}</dd></div>
-          <div class="full"><dt>플레이스·블로그 주소</dt><dd>${link}</dd></div>
+          <div class="full"><dt>업장 주소</dt><dd>${link}</dd></div>
           <div><dt>대표 경력·자격</dt><dd>${esc(l.career || "-")}</dd></div>
           <div><dt>관심 서비스</dt><dd>${esc(l.plan || "-")}</dd></div>
           <div class="full"><dt>고민되는 점</dt><dd>${esc(l.message || "-")}</dd></div>
@@ -321,7 +321,7 @@ $("#list").addEventListener("click", async e => {
 
 /* ---------- CSV 다운로드 (엑셀에서 한글이 깨지지 않게 BOM 포함) ---------- */
 $("#csvBtn").addEventListener("click", () => {
-  const cols = [["created_at", "신청일시"], ["status", "상태"], ["business", "업체명"], ["phone", "연락처"], ["category", "업종"], ["area", "지역"], ["place_url", "플레이스·블로그"], ["career", "대표 경력"], ["plan", "관심 서비스"], ["message", "고민"], ["who", "문의자"], ["memo", "메모"]];
+  const cols = [["created_at", "신청일시"], ["status", "상태"], ["business", "업체명"], ["phone", "연락처"], ["category", "업종"], ["area", "지역"], ["place_url", "업장 주소"], ["career", "대표 경력"], ["plan", "관심 서비스"], ["message", "고민"], ["who", "문의자"], ["memo", "메모"]];
   const cell = v => { let s = String(v ?? ""); if (/^[=+\-@]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
   const rows = visible().map(l => cols.map(([k]) => cell(k === "created_at" ? fmtDate(l[k]) : l[k])).join(","));
   const csv = "﻿" + [cols.map(c => cell(c[1])).join(","), ...rows].join("\r\n");
