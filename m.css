@@ -80,3 +80,10 @@
   /* 작은 단계 카드 넘기기 */
   .do-grid.m-sw > *{min-height:0}
 }
+/* 261226 WHAT YOU GET 휴대폰 넘기기: 깜빡임 없이 */
+@media (max-width:900px){
+  .hf-v.m-sw > li > :not(.st-c){opacity:1 !important;transition:none !important}
+  .hf-v.m-sw > li .st-c{transition:background-color .3s,color .3s !important;transform:none !important}
+  .hf-v.m-sw > li:not(.on){border-color:rgba(255,255,255,.08) !important}
+  #value .hf-v.m-sw > li.on{border-color:rgba(95,227,154,.45) !important}
+}
