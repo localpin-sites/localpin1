@@ -65,7 +65,7 @@
   <p class="pm-line">원장님은 업장만 지키세요.<br><b>손님이 찾아오는 길은 로컬핀이 만듭니다.</b></p>
   <div class="pm-num pm-4">
     <div class="pm-hit"><strong>3<small>배</small></strong><b>매출 상승</b><p>대표가 직접 운영하는 두&nbsp;업장</p></div>
-    <div class="pm-hit"><strong>10<small>배</small></strong><b>상담 문의 증가</b><p>교육원·산후관리 두 곳&nbsp;모두</p></div>
+    <div class="pm-hit"><strong>10<small>배</small></strong><b>상담 문의 증가</b><p>직접 운영·총괄하는 두 곳&nbsp;모두</p></div>
     <div><strong><span data-to="100">100</span><small>%</small></strong><b>1:1 맞춤 제작</b><p>템플릿 없이 업장마다&nbsp;처음부터</p></div>
     <div><strong><span data-to="0">0</span><small>%</small></strong><b>광고비 수수료</b><p>검색광고 광고비는 전액&nbsp;원장님&nbsp;것</p></div>
   </div>
@@ -254,7 +254,7 @@
     </div>
     <form class="fm" id="form" novalidate>
       <span class="fm-time"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>예상 소요 시간 1분</span><h3>무료 브랜드 진단 신청서</h3><p class="fm-req">* 표시만 필수입니다.</p>
-      <div class="fm-2"><label>사업장명 *<input type="text" id="fName" name="business" placeholder="예) 행복요양보호사교육원" autocomplete="organization"></label><label>업종 *<select id="fType" name="category"><option value="">선택해주세요</option><option>요양보호사교육원</option><option>산후관리사 파견업체</option><option>방문요양센터</option><option>평생교육원·학원</option><option>상담·심리센터</option><option>세무·법무·노무 사무소</option><option>병원·의원</option><option>필라테스·뷰티</option><option>기타</option></select></label></div>
+      <div class="fm-2"><label>사업장명 *<input type="text" id="fName" name="business" placeholder="예) 행복요양보호사교육원" autocomplete="organization"></label><label>업종 *<select id="fType" name="category"><option value="">선택해주세요</option><option>요양보호사교육원</option><option>산모·신생아 서비스 제공기관</option><option>방문요양센터</option><option>평생교육원·학원</option><option>상담·심리센터</option><option>세무·법무·노무 사무소</option><option>병원·의원</option><option>필라테스·뷰티</option><option>기타</option></select></label></div>
       <div class="fm-2"><label>지역 *<input type="text" id="fArea" name="area" placeholder="예) 성남시 분당구 정자동"></label><label>연락처 *<input type="tel" id="fPhone" name="phone" placeholder="010-0000-0000" autocomplete="tel" inputmode="tel"></label></div>
       <p class="fm-area" id="areaNote" hidden></p>
       <label>업장 주소 <small>플레이스·블로그·홈페이지 중 하나 · 없으면 비워 두세요</small><input type="url" id="fLink" name="place_url" placeholder="https://naver.me/..." inputmode="url"></label>
@@ -351,7 +351,7 @@ const result = $("#result");
 // 진행 불가 지역: 대표가 운영하거나 홍보를 총괄하는 업체와 상권이 겹치는 같은 업종
 const EXCLUDED = [
   { type: "요양보호사교육원", test: /상현/, label: "용인시 수지구 상현동" },
-  { type: "산후관리사 파견업체", test: /수원/, label: "수원시" }
+  { type: "산모·신생아 서비스 제공기관", test: /수원/, label: "수원시" }
 ];
 function excludedArea() {
   const type = $("#fType").value, area = $("#fArea").value.replace(/\s/g, "");

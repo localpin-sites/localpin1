@@ -9,15 +9,18 @@
  // 큰 화면 속 홈페이지: 지금 보는 판만 첫 화면에서 1.6초 멈췄다가 내려감. 다른 판으로 넘어가면 첫 화면으로 되감음
  let act=null;const im0=p=>p.querySelector('.pzz-scr img');
  const roll=p=>{const im=im0(p);if(p._a){p._a.cancel();p._a=null;}if(still||p!==act||!im.hasAttribute('data-roll')||!im.naturalWidth)return;
-  const d=im.offsetHeight-im.parentNode.clientHeight;if(d<20)return;const u=d*13+3200,h=1600/u;p._a=im.animate([{transform:'none'},{transform:'none',offset:h},{transform:`translateY(${-d}px)`,offset:1-h},{transform:`translateY(${-d}px)`}],{duration:u,direction:'alternate',iterations:Infinity,easing:'linear'});};
+  const d=im.offsetHeight-im.parentNode.clientHeight;if(d<20)return;const u=d*11+3200,h=1600/u;p._a=im.animate([{transform:'none'},{transform:'none',offset:h},{transform:`translateY(${-d}px)`,offset:1-h},{transform:`translateY(${-d}px)`}],{duration:u,direction:'alternate',iterations:Infinity,easing:'linear'});};
  const back=p=>{const im=im0(p);if(!p._a)return;const t=getComputedStyle(im).transform;p._a.cancel();p._a=null;if(t!=='none')im.animate([{transform:t},{transform:'none'}],{duration:500,easing:'ease-out'});};
- const play=k=>{const p=P[k],r=p.querySelector('.pzz-scr').getBoundingClientRect(),ok=r.top<innerHeight*.6&&r.bottom>innerHeight*.25&&(!wide()||scrollY+innerHeight*.2>=topOf(k)),n=ok?p:null;if(n===act)return;const o=act;act=n;if(o)back(o);if(n)roll(n);};
+ // 화면이 60% 넘게 보이면 시작, 가려지거나 벗어나면 첫 화면으로 되감음 (큰 모니터에서 두 판이 함께 보이면 가운데에 가까운 판만)
+ const see=i=>{const r=P[i].querySelector('.pzz-scr').getBoundingClientRect(),nx=wide()&&P[i+1]?P[i+1].getBoundingClientRect().top:1e9;return(Math.min(r.bottom,innerHeight,nx)-Math.max(r.top,70))/r.height;};
+ const play=k=>{const V=P.map((p,i)=>wide()||i===k?see(i):0);let n=null,d=1e9;P.forEach((p,i)=>{if(V[i]<.6)return;const r=p.getBoundingClientRect(),e=Math.abs((r.top+r.bottom-innerHeight)/2);if(e<d){d=e;n=p;}});
+  if(!n&&act&&V[P.indexOf(act)]>=.3||n===act)return;const o=act;act=n;if(o)back(o);if(n)roll(n);};
  let q=0;const cur=()=>{q=0;let k=0;if(wide())P.forEach((p,i)=>{if(scrollY+innerHeight*.35>=topOf(i))k=i;});else{const c=ps.scrollLeft+ps.clientWidth/2;let d=1e9;P.forEach((p,i)=>{const e=Math.abs(p.offsetLeft+p.offsetWidth/2-c);if(e<d){d=e;k=i;}});}mark(k);play(k);};
  const ask=()=>{if(!q)q=requestAnimationFrame(cur);};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);ps.addEventListener('scroll',ask,{passive:true});
  P.forEach(p=>{const im=p.querySelector('.pzz-scr img'),ph=p.querySelector('.pzz-ph img'),st=p.querySelector('.pzz-s'),em=p.querySelector('.pzz-bar em'),go=p.querySelector('.pzz-go'),B=[...p.querySelectorAll('.pzz-th button')];
   im.addEventListener('load',()=>roll(p));
   B.forEach(b=>b.onclick=()=>{if(b.getAttribute('aria-pressed')==='true')return;B.forEach(x=>x.setAttribute('aria-pressed',x===b));const d=b.dataset,real=d.real==='1',ln=d.long==='1';st.classList.add('pzz-swap');
-   setTimeout(()=>{if(p._a){p._a.cancel();p._a=null;}im.toggleAttribute('data-roll',ln);im.src=ln?`long-${d.k}.webp?v=2`:`gal-${d.k}-pc.webp`;ph.src=`gal-${d.k}-m.webp`;em.textContent=real?'실제 운영 중':'디자인 샘플 · 가상 업체';em.classList.toggle('on',real);
+   setTimeout(()=>{if(p._a){p._a.cancel();p._a=null;}im.toggleAttribute('data-roll',ln);im.src=ln?`long-${d.k}.webp?v=3`:`gal-${d.k}-pc.webp`;ph.src=`gal-${d.k}-m.webp`;em.textContent=real?'실제 운영 중':'디자인 샘플 · 가상 업체';em.classList.toggle('on',real);
     go.hidden=!d.href;if(d.href){go.href=d.href;go.textContent=(real?'사이트 보기':'샘플 열어 보기')+' ↗';}
     const show=()=>st.classList.remove('pzz-swap');im.decode?im.decode().then(show,show):show();},still?0:220);});});
  const io=new IntersectionObserver(es=>es.forEach(e=>{e.target.classList.toggle('see',e.isIntersecting);}),{threshold:.15});
