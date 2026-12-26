@@ -25,8 +25,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="site.css?v=261221">
-<link rel="stylesheet" href="b.css?v=261221">
-<link rel="stylesheet" href="m.css?v=261226">
+<link rel="stylesheet" href="b.css?v=261226">
+<link rel="stylesheet" href="folio.css?v=261226">
+<link rel="stylesheet" href="m.css?v=261226b">
 <style>
 .vk-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:760px;margin:6px auto 14px}
 .vk-tabs button{font:inherit;font-size:14px;font-weight:700;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:#4A5650;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,border-color .2s}
@@ -132,7 +133,7 @@
       로컬핀 마케팅
     </a>
     <nav class="svc-nav" aria-label="서비스">
-      <a href="about.html">로컬핀 소개</a>
+      <a href="about.html">로컬핀 소개</a><a href="process.html">제작 과정</a>
       <a href="homepage.html" aria-current="page">홈페이지</a>
       <a href="place.html">플레이스</a>
       <a href="blog.html">블로그</a>
@@ -152,7 +153,7 @@
         <div class="eyebrow">서비스 03 · 홈페이지 제작</div>
         <p class="s3-bubble d-bubble"><b>원장 퍼스널 브랜딩 전문 홈페이지 제작</b></p>
         <h1>검색 끝에서 손님이 확인하는 곳,<br><em>신뢰를 설계한 홈페이지.</em></h1>
-        <p class="sub sub-key"><b>“원장님의 이야기를 브랜드로 담아, 손님과&nbsp;연결합니다.”</b></p>
+        <p class="sub sub-key"><b>“성공적인 브랜딩·문의가&nbsp;들어오는 증명된 가치를 제공합니다.”</b></p>
         <p class="sub">마음에 드는 사이트가 있다면 보여 주세요. 그 방향을 참고해 우리 사업장에 맞는 <span class="mark">문구와 화면을 1:1로 설계</span>합니다.</p>
         <ul class="hl-stat"><li><b>1:1</b><span>템플릿 없는 맞춤&nbsp;제작</span></li><li><b>21<small>일</small></b><span>최대 제작&nbsp;기간</span></li><li><b>0<small>원</small></b><span>기본 호스팅&nbsp;비용</span></li></ul>
         <div class="real-links">
@@ -194,34 +195,42 @@
 
   <section id="designs" class="x-sec x-tinted"><div class="x-wrap">
   <div class="x-sec-head"><span class="x-eyebrow">DESIGN PORTFOLIO</span>
-    <h2>업종의 성격에 맞춰,<br><em>디자인의 결부터 다르게 설계합니다.</em></h2>
-    <p>분야마다 손님이 믿음을 느끼는 화면이 다릅니다. 분야를 골라 로컬핀의 디자인을 미리 보세요.<br>마음에 드는 디자인이 따로 있으시면 가져오셔도 됩니다.</p></div>
-  <div class="x-pf-tabs" role="tablist">
-    <button class="x-on" data-f="all">전체</button><button data-f="edu">요양보호사교육원</button><button data-f="baby">산후관리</button><button data-f="care">방문요양</button><button data-f="life">평생교육원</button><button data-f="mind">상담센터</button><button data-f="clinic">병원·의원</button><button data-f="law">법률사무소</button><button data-f="tax">세무사</button><button data-f="pharma">제약·바이오</button>
+    <h2>돌봄과 교육,<br><em>가장 잘 아는 업종부터 보여 드립니다.</em></h2>
+    <p>홈페이지만 따로 놀지 않게, 플레이스와 블로그까지 한 브랜드로 만듭니다.</p></div>
+  <div class="pzz-tabs" role="group" aria-label="업종 고르기"><button type="button" class="on" data-t="pzz-post">산후관리</button><button type="button" data-t="pzz-life">평생교육원</button><button type="button" data-t="pzz-visit">방문요양</button><button type="button" data-t="pzz-cg">요양보호사교육원</button></div>
+  <div class="pzz-ps" data-m="keep">
+    <article class="pzz-p" id="pzz-post" style="--i:0;--bg:#F1E9DF;--bg2:#F9F4EE;--k:#7A5A2B">
+      <div class="pzz-l"><span class="pzz-n">01 · 산후관리</span><h3>산모님이 집에 들일 사람을<br>고르는 화면입니다</h3><p>대표가 직접 상담한다는 약속과 실제 후기를 먼저 보여 줍니다.</p>
+        <div class="pzz-th" role="group" aria-label="산후관리 디자인 고르기"><button type="button" aria-pressed="true" data-k="sd" data-long="1" data-href="https://suwonsaimdang.com/" data-real="1"><img src="gal-sd-pc.webp" alt="" loading="lazy"><span><i class="on">실제 제작</i>아이보리 · 골드</span></button><button type="button" aria-pressed="false" data-k="bombit" data-long="1" data-href="design/bombit/" data-real="0"><img src="gal-bombit-pc.webp" alt="" loading="lazy"><span><i>샘플</i>코랄 · 둥근 사진</span></button><button type="button" aria-pressed="false" data-k="post" data-long="0" data-href="" data-real="0"><img src="gal-post-pc.webp" alt="" loading="lazy"><span><i>샘플</i>세이지 · 봄 사진</span></button></div>
+        <a class="pzz-go" href="https://suwonsaimdang.com/" target="_blank" rel="noopener">사이트 보기 ↗</a></div>
+      <div class="pzz-s"><div class="pzz-b"><div class="pzz-bar"><i></i><i></i><i></i><em class="on">실제 운영 중</em></div><div class="pzz-scr"><img src="long-sd.webp" alt="산후관리 홈페이지 화면" loading="lazy" data-roll></div></div><div class="pzz-ph"><img src="gal-sd-m.webp" alt="" loading="lazy"></div></div>
+      <div class="pzz-tk" aria-label="플레이스 이미지 · 블로그"><div class="pzz-col a"><div><img src="sd-place-1.jpg" alt="" loading="lazy"><img src="ps-sd-1.webp" alt="" loading="lazy"><img src="sd-place-4.jpg" alt="" loading="lazy"><img src="sd-place-1.jpg" alt="" loading="lazy"><img src="ps-sd-1.webp" alt="" loading="lazy"><img src="sd-place-4.jpg" alt="" loading="lazy"><img src="sd-place-1.jpg" alt="" loading="lazy"><img src="ps-sd-1.webp" alt="" loading="lazy"><img src="sd-place-4.jpg" alt="" loading="lazy"><img src="sd-place-1.jpg" alt="" loading="lazy"><img src="ps-sd-1.webp" alt="" loading="lazy"><img src="sd-place-4.jpg" alt="" loading="lazy"></div></div><div class="pzz-col b"><div><img src="ps-sd-2.webp" alt="" loading="lazy"><img src="blog-info.webp" alt="" loading="lazy"><img src="ps-sd-3.webp" alt="" loading="lazy"><img src="ps-sd-2.webp" alt="" loading="lazy"><img src="blog-info.webp" alt="" loading="lazy"><img src="ps-sd-3.webp" alt="" loading="lazy"><img src="ps-sd-2.webp" alt="" loading="lazy"><img src="blog-info.webp" alt="" loading="lazy"><img src="ps-sd-3.webp" alt="" loading="lazy"><img src="ps-sd-2.webp" alt="" loading="lazy"><img src="blog-info.webp" alt="" loading="lazy"><img src="ps-sd-3.webp" alt="" loading="lazy"></div></div></div>
+    </article>
+    <article class="pzz-p" id="pzz-life" style="--i:1;--bg:#DCECE8;--bg2:#EFF7F5;--k:#0E6B60">
+      <div class="pzz-l"><span class="pzz-n">02 · 평생교육원</span><h3>이번 달 들을 수 있는 과정이<br>먼저 보입니다</h3><p>과정을 넘겨 보다가, 고른 과정 그대로 신청서까지 이어집니다.</p>
+        <div class="pzz-th" role="group" aria-label="평생교육원 디자인 고르기"><button type="button" aria-pressed="true" data-k="mirae" data-long="1" data-href="https://miraecare.co.kr/" data-real="1"><img src="gal-mirae-pc.webp" alt="" loading="lazy"><span><i class="on">실제 제작</i>청록 · 과정 안내</span></button><button type="button" aria-pressed="false" data-k="haesol" data-long="1" data-href="design/haesol/" data-real="0"><img src="gal-haesol-pc.webp" alt="" loading="lazy"><span><i>샘플</i>남색 · 굵은 제목</span></button><button type="button" aria-pressed="false" data-k="life" data-long="0" data-href="" data-real="0"><img src="gal-life-pc.webp" alt="" loading="lazy"><span><i>샘플</i>보라 · 저녁반</span></button></div>
+        <a class="pzz-go" href="https://miraecare.co.kr/" target="_blank" rel="noopener">사이트 보기 ↗</a></div>
+      <div class="pzz-s"><div class="pzz-b"><div class="pzz-bar"><i></i><i></i><i></i><em class="on">실제 운영 중</em></div><div class="pzz-scr"><img src="long-mirae.webp" alt="평생교육원 홈페이지 화면" loading="lazy" data-roll></div></div><div class="pzz-ph"><img src="gal-mirae-m.webp" alt="" loading="lazy"></div></div>
+      <div class="pzz-tk" aria-label="플레이스 이미지 · 블로그"><div class="pzz-col a"><div><img src="ps-mc-1.webp" alt="" loading="lazy"><img src="blog-post-mc1.webp" alt="" loading="lazy"><img src="ps-mc-4.webp" alt="" loading="lazy"><img src="ps-mc-3.webp" alt="" loading="lazy"><img src="ps-mc-1.webp" alt="" loading="lazy"><img src="blog-post-mc1.webp" alt="" loading="lazy"><img src="ps-mc-4.webp" alt="" loading="lazy"><img src="ps-mc-3.webp" alt="" loading="lazy"><img src="ps-mc-1.webp" alt="" loading="lazy"><img src="blog-post-mc1.webp" alt="" loading="lazy"><img src="ps-mc-4.webp" alt="" loading="lazy"><img src="ps-mc-3.webp" alt="" loading="lazy"><img src="ps-mc-1.webp" alt="" loading="lazy"><img src="blog-post-mc1.webp" alt="" loading="lazy"><img src="ps-mc-4.webp" alt="" loading="lazy"><img src="ps-mc-3.webp" alt="" loading="lazy"></div></div><div class="pzz-col b"><div><img src="ps-mc-5.webp" alt="" loading="lazy"><img src="ps-mc-2.webp" alt="" loading="lazy"><img src="blog-post-mc2.webp" alt="" loading="lazy"><img src="ps-mc-6.webp" alt="" loading="lazy"><img src="ps-mc-5.webp" alt="" loading="lazy"><img src="ps-mc-2.webp" alt="" loading="lazy"><img src="blog-post-mc2.webp" alt="" loading="lazy"><img src="ps-mc-6.webp" alt="" loading="lazy"><img src="ps-mc-5.webp" alt="" loading="lazy"><img src="ps-mc-2.webp" alt="" loading="lazy"><img src="blog-post-mc2.webp" alt="" loading="lazy"><img src="ps-mc-6.webp" alt="" loading="lazy"><img src="ps-mc-5.webp" alt="" loading="lazy"><img src="ps-mc-2.webp" alt="" loading="lazy"><img src="blog-post-mc2.webp" alt="" loading="lazy"><img src="ps-mc-6.webp" alt="" loading="lazy"></div></div></div>
+    </article>
+    <article class="pzz-p" id="pzz-visit" style="--i:2;--bg:#E9DFD3;--bg2:#F6F0E8;--k:#7B4B2A">
+      <div class="pzz-l"><span class="pzz-n">03 · 방문요양</span><h3>부모님을 맡길 곳인지,<br>자녀가 먼저 확인합니다</h3><p>등급 신청과 비용, 누가 찾아오는지를 첫 화면에서 답합니다.</p>
+        <div class="pzz-th" role="group" aria-label="방문요양 디자인 고르기"><button type="button" aria-pressed="true" data-k="ondam" data-long="1" data-href="design/ondam/" data-real="0"><img src="gal-ondam-pc.webp" alt="" loading="lazy"><span><i>샘플</i>사진 가득 · 돌봄</span></button><button type="button" aria-pressed="false" data-k="visit1" data-long="0" data-href="" data-real="0"><img src="gal-visit1-pc.webp" alt="" loading="lazy"><span><i>샘플</i>하늘빛 · 말벗</span></button><button type="button" aria-pressed="false" data-k="visit2" data-long="0" data-href="" data-real="0"><img src="gal-visit2-pc.webp" alt="" loading="lazy"><span><i>샘플</i>남색 · 상황 고르기</span></button></div>
+        <a class="pzz-go" href="design/ondam/" target="_blank" rel="noopener">샘플 열어 보기 ↗</a></div>
+      <div class="pzz-s"><div class="pzz-b"><div class="pzz-bar"><i></i><i></i><i></i><em class="">디자인 샘플 · 가상 업체</em></div><div class="pzz-scr"><img src="long-ondam.webp" alt="방문요양 홈페이지 화면" loading="lazy" data-roll></div></div><div class="pzz-ph"><img src="gal-ondam-m.webp" alt="" loading="lazy"></div></div>
+      <div class="pzz-tk" aria-label="플레이스 이미지 · 블로그 샘플"><div class="pzz-col a"><div><img src="od-2.webp" alt="" loading="lazy"><img src="od-3.webp" alt="" loading="lazy"><img src="od-6.webp" alt="" loading="lazy"><img src="od-1.webp" alt="" loading="lazy"><img src="od-2.webp" alt="" loading="lazy"><img src="od-3.webp" alt="" loading="lazy"><img src="od-6.webp" alt="" loading="lazy"><img src="od-1.webp" alt="" loading="lazy"><img src="od-2.webp" alt="" loading="lazy"><img src="od-3.webp" alt="" loading="lazy"><img src="od-6.webp" alt="" loading="lazy"><img src="od-1.webp" alt="" loading="lazy"><img src="od-2.webp" alt="" loading="lazy"><img src="od-3.webp" alt="" loading="lazy"><img src="od-6.webp" alt="" loading="lazy"><img src="od-1.webp" alt="" loading="lazy"></div></div><div class="pzz-col b"><div><img src="od-4.webp" alt="" loading="lazy"><img src="od-7.webp" alt="" loading="lazy"><img src="od-5.webp" alt="" loading="lazy"><img src="od-4.webp" alt="" loading="lazy"><img src="od-7.webp" alt="" loading="lazy"><img src="od-5.webp" alt="" loading="lazy"><img src="od-4.webp" alt="" loading="lazy"><img src="od-7.webp" alt="" loading="lazy"><img src="od-5.webp" alt="" loading="lazy"><img src="od-4.webp" alt="" loading="lazy"><img src="od-7.webp" alt="" loading="lazy"><img src="od-5.webp" alt="" loading="lazy"></div></div></div>
+    </article>
+    <article class="pzz-p" id="pzz-cg" style="--i:3;--bg:#DFE5EE;--bg2:#F2F5F9;--k:#9C2F62">
+      <div class="pzz-l"><span class="pzz-n">04 · 요양보호사교육원</span><h3>언제 개강하고 얼마인지,<br>찾지 않아도 보입니다</h3><p>다음 개강일과 국비지원, 합격 실적을 한 화면에 모았습니다.</p>
+        <div class="pzz-th" role="group" aria-label="요양보호사교육원 디자인 고르기"><button type="button" aria-pressed="true" data-k="sh" data-long="1" data-href="https://sanghyuncare.com/" data-real="1"><img src="gal-sh-pc.webp" alt="" loading="lazy"><span><i class="on">실제 제작</i>수업 사진 · 신뢰</span></button><button type="button" aria-pressed="false" data-k="cg1" data-long="0" data-href="" data-real="0"><img src="gal-cg1-pc.webp" alt="" loading="lazy"><span><i>샘플</i>주황 · 개강일</span></button><button type="button" aria-pressed="false" data-k="cg2" data-long="0" data-href="" data-real="0"><img src="gal-cg2-pc.webp" alt="" loading="lazy"><span><i>샘플</i>딥그린 · 명조</span></button></div>
+        <a class="pzz-go" href="https://sanghyuncare.com/" target="_blank" rel="noopener">사이트 보기 ↗</a></div>
+      <div class="pzz-s"><div class="pzz-b"><div class="pzz-bar"><i></i><i></i><i></i><em class="on">실제 운영 중</em></div><div class="pzz-scr"><img src="long-sh.webp" alt="요양보호사교육원 홈페이지 화면" loading="lazy" data-roll></div></div><div class="pzz-ph"><img src="gal-sh-m.webp" alt="" loading="lazy"></div></div>
+      <div class="pzz-tk" aria-label="플레이스 이미지 · 블로그"><div class="pzz-col a"><div><img src="ps-sh-1.webp" alt="" loading="lazy"><img src="bc-sh-2.webp" alt="" loading="lazy"><img src="ps-sh-4.webp" alt="" loading="lazy"><img src="bc-sh-3.webp" alt="" loading="lazy"><img src="ps-sh-1.webp" alt="" loading="lazy"><img src="bc-sh-2.webp" alt="" loading="lazy"><img src="ps-sh-4.webp" alt="" loading="lazy"><img src="bc-sh-3.webp" alt="" loading="lazy"><img src="ps-sh-1.webp" alt="" loading="lazy"><img src="bc-sh-2.webp" alt="" loading="lazy"><img src="ps-sh-4.webp" alt="" loading="lazy"><img src="bc-sh-3.webp" alt="" loading="lazy"><img src="ps-sh-1.webp" alt="" loading="lazy"><img src="bc-sh-2.webp" alt="" loading="lazy"><img src="ps-sh-4.webp" alt="" loading="lazy"><img src="bc-sh-3.webp" alt="" loading="lazy"></div></div><div class="pzz-col b"><div><img src="ps-sh-3.webp" alt="" loading="lazy"><img src="bc-sh-1.webp" alt="" loading="lazy"><img src="blog-post-sh1.webp" alt="" loading="lazy"><img src="bc-sh-4.webp" alt="" loading="lazy"><img src="ps-sh-3.webp" alt="" loading="lazy"><img src="bc-sh-1.webp" alt="" loading="lazy"><img src="blog-post-sh1.webp" alt="" loading="lazy"><img src="bc-sh-4.webp" alt="" loading="lazy"><img src="ps-sh-3.webp" alt="" loading="lazy"><img src="bc-sh-1.webp" alt="" loading="lazy"><img src="blog-post-sh1.webp" alt="" loading="lazy"><img src="bc-sh-4.webp" alt="" loading="lazy"><img src="ps-sh-3.webp" alt="" loading="lazy"><img src="bc-sh-1.webp" alt="" loading="lazy"><img src="blog-post-sh1.webp" alt="" loading="lazy"><img src="bc-sh-4.webp" alt="" loading="lazy"></div></div></div>
+    </article>
   </div>
-  <div class="x-pf-grid">
-    <article class="x-pf" data-c="edu"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-sh-pc.webp" alt="요양보호사교육원 홈페이지 디자인"></div><div class="x-m-ph"><img src="gal-sh-m.webp" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag x-real">실제 운영 중</span><span class="x-cat">요양보호사교육원</span><h3>남색 · 신뢰형</h3><p>개강 일정과 교육비가 첫 화면에서 바로 보이는 구성</p></div></article>
-    <article class="x-pf" data-c="baby"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-sd-pc.webp" alt="산후관리 홈페이지 디자인"></div><div class="x-m-ph"><img src="gal-sd-m.webp" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag x-real">실제 운영 중</span><span class="x-cat">산후관리</span><h3>아이보리 · 골드 프리미엄형</h3><p>대표원장 1:1 상담과 예약 현황을 앞세운 구성</p></div></article>
-    <article class="x-pf" data-c="baby"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-bombit-pc.webp" alt="산후관리 홈페이지 디자인 샘플"></div><div class="x-m-ph"><img src="gal-bombit-m.webp" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag">디자인 샘플</span><span class="x-cat">산후관리</span><h3>코랄 · 둥근 사진형</h3><p>부드러운 색과 둥근 사진으로 편안함을 전하는 구성</p></div></article>
-    <article class="x-pf" data-c="care"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-ondam-pc.webp" alt="방문요양 홈페이지 디자인 샘플"></div><div class="x-m-ph"><img src="gal-ondam-m.webp" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag">디자인 샘플</span><span class="x-cat">방문요양</span><h3>사진 가득 · 따뜻한 돌봄형</h3><p>보호자가 궁금한 등급·비용 안내를 먼저 보여 주는 구성</p></div></article>
-    <article class="x-pf" data-c="life"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-haesol-pc.webp" alt="평생교육원 홈페이지 디자인 샘플"></div><div class="x-m-ph"><img src="gal-haesol-m.webp" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag">디자인 샘플</span><span class="x-cat">평생교육원</span><h3>남색 · 굵은 제목형</h3><p>과정 목록과 수강 신청이 한눈에 들어오는 구성</p></div></article>
-    <article class="x-pf" data-c="mind"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-maeumsup-pc.webp" alt="상담센터 홈페이지 디자인 샘플"></div><div class="x-m-ph"><img src="gal-maeumsup-m.webp" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag">디자인 샘플</span><span class="x-cat">상담센터</span><h3>초록 · 아치 사진형</h3><p>상담사 소개와 첫 상담 절차를 차분하게 풀어낸 구성</p></div></article>
-    <article class="x-pf" data-c="clinic"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-clinic-pc.jpg" alt="병원·의원 홈페이지 디자인 샘플"></div><div class="x-m-ph"><img src="gal-clinic-m.jpg" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag">디자인 샘플</span><span class="x-cat">병원·의원</span><h3>베이지 · 명조 클리닉형</h3><p>원장 사진과 오늘 진료 시간·예약을 첫 화면에 둔 구성</p></div></article>
-    <article class="x-pf" data-c="law"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-law-pc.jpg" alt="법률사무소 홈페이지 디자인 샘플"></div><div class="x-m-ph"><img src="gal-law-m.jpg" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag">디자인 샘플</span><span class="x-cat">법률사무소</span><h3>짙은 남색 · 골드 중후형</h3><p>업무 분야와 상담 예약으로 바로 이어지는 구성</p></div></article>
-    <article class="x-pf" data-c="tax"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-tax-pc.jpg" alt="세무사 홈페이지 디자인 샘플"></div><div class="x-m-ph"><img src="gal-tax-m.jpg" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag">디자인 샘플</span><span class="x-cat">세무사</span><h3>흰색 · 파랑 깔끔형</h3><p>서비스 종류와 상담 신청을 카드로 정리한 구성</p></div></article>
-    <article class="x-pf" data-c="pharma"><div class="x-mock"><div class="x-m-pc"><div class="x-bar"><i></i><i></i><i></i></div><img src="gal-pharma-pc.jpg" alt="제약·바이오 홈페이지 디자인 샘플"></div><div class="x-m-ph"><img src="gal-pharma-m.jpg" alt=""></div></div>
-      <div class="x-pf-t"><span class="x-tag">디자인 샘플</span><span class="x-cat">제약·바이오</span><h3>청록 · 기업 소개형</h3><p>연구·제품·품질을 한 흐름으로 보여 주는 회사 소개 구성</p></div></article>
-  </div>
-  <span class="x-swipe">← 옆으로 밀어서 더 보기 →</span><p class="x-pf-note"><b>‘실제 운영 중’</b>은 로컬핀이 직접 만들어 운영하는 홈페이지이고, <b>‘디자인 샘플’</b>은 분야별로 미리 만들어 둔 가상 업체 디자인입니다. 실제 제작 때는 원장님 사진과 글로 바뀝니다.</p>
+  <div class="pzz-o"><div class="pzz-oh"><h3>다른 업종도 처음부터 따로 디자인합니다</h3><span>디자인 샘플 11종</span></div>
+    <div class="pzz-mq" data-m="keep"><div><figure><img src="gal-eng-pc.webp" alt="영어학원 홈페이지 디자인 샘플" loading="lazy"><figcaption>영어학원</figcaption></figure><figure><img src="gal-law-pc.jpg" alt="법률사무소 홈페이지 디자인 샘플" loading="lazy"><figcaption>법률사무소</figcaption></figure><figure><img src="gal-pila-pc.webp" alt="필라테스 홈페이지 디자인 샘플" loading="lazy"><figcaption>필라테스</figcaption></figure><figure><img src="gal-music-pc.webp" alt="음악학원 홈페이지 디자인 샘플" loading="lazy"><figcaption>음악학원</figcaption></figure><figure><img src="gal-clinic-pc.jpg" alt="병원·의원 홈페이지 디자인 샘플" loading="lazy"><figcaption>병원·의원</figcaption></figure><figure><img src="gal-esth-pc.webp" alt="피부관리 홈페이지 디자인 샘플" loading="lazy"><figcaption>피부관리</figcaption></figure><figure><img src="gal-art-pc.webp" alt="미술학원 홈페이지 디자인 샘플" loading="lazy"><figcaption>미술학원</figcaption></figure><figure><img src="gal-tax-pc.jpg" alt="세무사 홈페이지 디자인 샘플" loading="lazy"><figcaption>세무사</figcaption></figure><figure><img src="gal-tkd-pc.webp" alt="태권도장 홈페이지 디자인 샘플" loading="lazy"><figcaption>태권도장</figcaption></figure><figure><img src="gal-maeumsup-pc.webp" alt="상담센터 홈페이지 디자인 샘플" loading="lazy"><figcaption>상담센터</figcaption></figure><figure><img src="gal-pharma-pc.jpg" alt="제약·바이오 홈페이지 디자인 샘플" loading="lazy"><figcaption>제약·바이오</figcaption></figure><span class="pzz-dup" aria-hidden="true"><figure><img src="gal-eng-pc.webp" alt="" data-x="영어학원 홈페이지 디자인 샘플" loading="lazy"><figcaption>영어학원</figcaption></figure><figure><img src="gal-law-pc.jpg" alt="" data-x="법률사무소 홈페이지 디자인 샘플" loading="lazy"><figcaption>법률사무소</figcaption></figure><figure><img src="gal-pila-pc.webp" alt="" data-x="필라테스 홈페이지 디자인 샘플" loading="lazy"><figcaption>필라테스</figcaption></figure><figure><img src="gal-music-pc.webp" alt="" data-x="음악학원 홈페이지 디자인 샘플" loading="lazy"><figcaption>음악학원</figcaption></figure><figure><img src="gal-clinic-pc.jpg" alt="" data-x="병원·의원 홈페이지 디자인 샘플" loading="lazy"><figcaption>병원·의원</figcaption></figure><figure><img src="gal-esth-pc.webp" alt="" data-x="피부관리 홈페이지 디자인 샘플" loading="lazy"><figcaption>피부관리</figcaption></figure><figure><img src="gal-art-pc.webp" alt="" data-x="미술학원 홈페이지 디자인 샘플" loading="lazy"><figcaption>미술학원</figcaption></figure><figure><img src="gal-tax-pc.jpg" alt="" data-x="세무사 홈페이지 디자인 샘플" loading="lazy"><figcaption>세무사</figcaption></figure><figure><img src="gal-tkd-pc.webp" alt="" data-x="태권도장 홈페이지 디자인 샘플" loading="lazy"><figcaption>태권도장</figcaption></figure><figure><img src="gal-maeumsup-pc.webp" alt="" data-x="상담센터 홈페이지 디자인 샘플" loading="lazy"><figcaption>상담센터</figcaption></figure><figure><img src="gal-pharma-pc.jpg" alt="" data-x="제약·바이오 홈페이지 디자인 샘플" loading="lazy"><figcaption>제약·바이오</figcaption></figure></span></div></div></div>
+  <p class="x-pf-note"><b>‘실제 제작’</b>은 로컬핀이 만들어 운영 중인 결과물이고, <b>‘샘플’</b>은 가상 업체로 만든 예시입니다.</p>
   <div class="x-pf-own"><div><b>원하시는 디자인이 따로 있으신가요?</b><span>마음에 드는 사이트 주소를 보내 주세요. 색감과 구성을 최대한 반영해 만듭니다.</span></div><a class="x-btn x-btn-primary" href="./#contact">이 분야 디자인으로 상담받기</a></div>
 </div></section>
 
@@ -230,9 +239,9 @@
       <div class="sec-head">
         <div class="eyebrow">실제 제작 사례</div>
         <h2 class="h2">업장마다 첫 화면에서 답해야 할 질문이 다릅니다</h2>
-        <p class="lead">대표가 직접 운영하는 교육원과, 홍보·마케팅을 총괄하는 산후관리 업체의 홈페이지입니다. 같은 틀로 만들지 않았습니다. 색감뿐 아니라 <b>첫 화면에 담는 내용과 순서</b>가 업장마다 달라집니다.</p>
+        <p class="lead">대표가 직접 운영하는 교육원, 홍보·마케팅을 총괄하는 산후관리 업체, 새로 문을 연 평생교육원의 홈페이지입니다. 같은 틀로 만들지 않았습니다. 색감뿐 아니라 <b>첫 화면에 담는 내용과 순서</b>가 업장마다 달라집니다.</p>
       </div>
-      <p class="x-swipe-hint" aria-hidden="true">옆으로 넘겨 보세요 →</p><div class="pf-work-grid">
+      <p class="x-swipe-hint" aria-hidden="true">옆으로 넘겨 보세요 →</p><div class="pf-work-grid wk3">
         <a class="wk" href="https://suwonsaimdang.com/" target="_blank" rel="noopener">
           <div class="wk-shot"><div class="wk-bar"><i></i><i></i><i></i><span>suwonsaimdang.com</span></div><img src="work-saimdang-2611.jpg" alt="사임당 홈케어 수원지사 홈페이지 첫 화면" loading="lazy"></div>
           <div class="wk-body">
@@ -246,14 +255,26 @@
           </div>
         </a>
         <a class="wk" href="https://sanghyuncare.com/" target="_blank" rel="noopener">
-          <div class="wk-shot"><div class="wk-bar"><i></i><i></i><i></i><span>sanghyuncare.com</span></div><img src="work-sanghyun-2611.jpg" alt="상현동요양보호사교육원 홈페이지 첫 화면" loading="lazy"></div>
+          <div class="wk-shot"><div class="wk-bar"><i></i><i></i><i></i><span>sanghyuncare.com</span></div><img src="work-sh-2612.jpg" alt="상현동요양보호사교육원 홈페이지 첫 화면" loading="lazy"></div>
           <div class="wk-body">
             <span class="chip rn-homepage-case">교육원 · 직접 운영 사례</span>
             <span class="wk-kind">요양보호사교육원 · 용인 수지</span>
             <b>상현동요양보호사교육원</b>
             <p class="wk-quote">“배움의 시작부터, 새로운 내일까지.”</p>
-            <p class="wk-why"><b>“언제 시작하고, 비용은 얼마인가요?”</b> 첫 화면 오른쪽에 지금 진행 중인 기수와 다음 개강, 국비지원 안내를 바로 보여 줍니다.</p>
-            <ul><li>“처음 하는 공부도 괜찮다”는 약속을 첫 화면에</li><li>요일별 전담 강사진·개별 보충·CBT 연습을 신뢰 근거로</li><li>진행 중인 기수·다음 개강·내일배움카드를 한눈에</li></ul>
+            <p class="wk-why"><b>“언제 시작하고, 비용은 얼마인가요?”</b> 첫 화면에서 합격 실적과 국비지원을, 바로 아래에서 다음 개강일과 교육비를 보여 줍니다.</p>
+            <ul><li>“처음 하는 공부도 괜찮다”는 약속을 첫 화면에</li><li>요일별 전담 강사진·개별 보충·CBT 연습을 신뢰 근거로</li><li>다음 개강·교육비·내일배움카드를 한눈에</li></ul>
+            <span class="wk-go">홈페이지 보기 ↗</span>
+          </div>
+        </a>
+        <a class="wk" href="https://miraecare.co.kr/" target="_blank" rel="noopener">
+          <div class="wk-shot"><div class="wk-bar"><i></i><i></i><i></i><span>miraecare.co.kr</span></div><img src="work-mirae-2612.jpg" alt="평생교육원 홈페이지 첫 화면" loading="lazy"></div>
+          <div class="wk-body">
+            <span class="chip rn-homepage-case">교육원 · 신규 개원 사례</span>
+            <span class="wk-kind">평생교육원 · 돌봄 실무 교육 · 화성</span>
+            <b>미○○어 평생교육원</b>
+            <p class="wk-quote">“하루 4시간, 돌봄 실무부터 취업 연계까지.”</p>
+            <p class="wk-why"><b>“이번 달에 어떤 교육을 받을 수 있나요?”</b> 첫 화면에서 과정을 넘겨 보고, 고른 과정 그대로 교육 신청서까지 이어집니다.</p>
+            <ul><li>이달의 과정과 교육 일정 달력을 한 페이지에</li><li>고른 과정이 자동으로 담기는 교육 신청서</li><li>센터가 직접 신청과 소식을 관리하는 화면</li></ul>
             <span class="wk-go">홈페이지 보기 ↗</span>
           </div>
         </a>
@@ -288,7 +309,7 @@
           <p>처음 공부를 시작하는 분이 궁금해하는 순서대로 만들었습니다.</p>
         </div>
         <p class="x-swipe-hint" aria-hidden="true">옆으로 넘겨 보세요 →</p><ol class="hp-ana-list">
-          <li><div class="hp-ana-shot"><img src="work-sanghyun-2611.jpg" alt="상현동요양보호사교육원 홈페이지 첫 화면 화면" loading="lazy"></div><div class="hp-ana-body"><span class="hp-ana-k">01 · 첫 화면</span><b>배움의 시작부터, 새로운 내일까지.</b><p>지금 시작할 수 있는지 바로 확인</p></div></li>
+          <li><div class="hp-ana-shot"><img src="work-sh-2612.jpg" alt="상현동요양보호사교육원 홈페이지 첫 화면 화면" loading="lazy"></div><div class="hp-ana-body"><span class="hp-ana-k">01 · 첫 화면</span><b>배움의 시작부터, 새로운 내일까지.</b><p>지금 시작할 수 있는지 바로 확인</p></div></li>
           <li><div class="hp-ana-shot"><img src="sh-sec-philosophy.jpg" alt="상현동요양보호사교육원 홈페이지 왜 상현동인가 화면" loading="lazy"></div><div class="hp-ana-body"><span class="hp-ana-k">02 · 왜 상현동인가</span><b>누구도 뒤처지지 않는 배움을 위해.</b><p>처음 공부해도 괜찮다는 안심</p></div></li>
           <li><div class="hp-ana-shot"><img src="sh-sec-programs.jpg" alt="상현동요양보호사교육원 홈페이지 교육과정 화면" loading="lazy"></div><div class="hp-ana-body"><span class="hp-ana-k">03 · 교육과정</span><b>필요한 과정을, 필요한 만큼 깊이 있게.</b><p>내게 맞는 과정을 쉽게 고르기</p></div></li>
           <li><div class="hp-ana-shot"><img src="sh-sec-why.jpg" alt="상현동요양보호사교육원 홈페이지 대표원장 소개 화면" loading="lazy"></div><div class="hp-ana-body"><span class="hp-ana-k">04 · 대표원장 소개</span><b>다시 시작할 용기를 얻는 곳.</b><p>누가 가르치는지 얼굴로 확인</p></div></li>
@@ -514,7 +535,6 @@ document.querySelectorAll('.dsg-tabs button').forEach(b => b.addEventListener('c
 <script>if(!wcs_add) var wcs_add = {}; wcs_add["wa"] = "d4ee1384679c6"; if(window.wcs) { wcs_do(); }</script>
 <div class="x-mbar"><a class="x-g" href="#packages">가격 보기</a><a href="./?pick=home#contact">무료 브랜드 진단 신청</a></div>
 <script>
-document.querySelectorAll('.x-pf-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.x-pf-tabs button').forEach(x=>x.classList.toggle('x-on',x===b));const f=b.dataset.f;document.querySelectorAll('.x-pf').forEach(p=>p.hidden=!(f==='all'||p.dataset.c===f));});
 document.querySelectorAll('.x-pt-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.x-pt-tabs button').forEach(x=>x.classList.toggle('x-on',x===b));document.querySelector('.x-pt').dataset.show=b.dataset.s;});
 (function(){const h=document.querySelector('.d-hero');if(!h)return;const W=1440,H=600;let p='';
 for(let i=0;i<40;i++){let d='';for(let x=-20;x<=W+20;x+=16){const t=x/W;const y=H*.6+Math.sin(t*5.2+i*.07)*(110-i*1.6)*Math.sin(t*3.14+.2)+Math.cos(t*9+i*.11)*16+i*5.5;d+=(x<0?'M':'L')+x+' '+y.toFixed(1)+' ';}
@@ -528,7 +548,8 @@ p+='<path d="'+d+'" fill="none" stroke="url(#wg3)" stroke-width="1" opacity="'+(
 h.insertAdjacentHTML('afterbegin','<svg class="hw3-wv" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wg3" x1="0" x2="1"><stop offset="0" stop-color="#D8F56A"/><stop offset=".45" stop-color="#5FE39A"/><stop offset="1" stop-color="#1E7A4A"/></linearGradient></defs>'+p+'</svg>');})();
 </script>
 <script src="cart.js?v=261216"></script>
-<script src="m.js?v=261222b"></script>
+<script src="m.js?v=261226"></script>
+<script src="folio.js?v=261226"></script>
 <script>if(matchMedia("(max-width:900px)").matches)document.querySelectorAll(".x-pt-det").forEach(d=>d.open=false);</script>
 <script>
 /* 261215 가치 목록: 구성 버튼·아래 카드를 누르면 그 구성 내용으로 바뀜 */

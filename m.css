@@ -87,3 +87,10 @@
   .hf-v.m-sw > li:not(.on){border-color:rgba(255,255,255,.08) !important}
   #value .hf-v.m-sw > li.on{border-color:rgba(95,227,154,.45) !important}
 }
+
+/* 261226 메뉴 8개: 휴대폰은 옆으로 밀기 */
+@media(max-width:600px){header .nav,header .svc-nav{justify-content:flex-start!important;gap:0!important;overflow-x:auto;margin:0 -20px!important;padding-left:14px!important;padding-right:34px!important;width:calc(100% + 40px)!important;flex:0 0 calc(100% + 40px)!important;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+ header .nav a,header .svc-nav a{flex:0 0 auto;font-size:14px!important;letter-spacing:-.03em!important;padding:7px 8px!important}}
+header .nav a,header .svc-nav a{white-space:nowrap}
+@media(min-width:861px) and (max-width:1180px){header .nav a,header .svc-nav a,header.top.fl .nav a{font-size:13.5px;padding:8px 8px}}
+@media(min-width:861px) and (max-width:1000px){header .nav a,header .svc-nav a,header.top.fl .nav a{font-size:12.5px;padding:8px 5px;letter-spacing:-.05em}header .svc-nav{gap:0}header .btn-sm{font-size:12.5px;padding-left:12px;padding-right:12px}}

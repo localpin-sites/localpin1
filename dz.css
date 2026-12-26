@@ -449,3 +449,29 @@ body.lp-dark .pfs-sm .pfs-h p{color:rgba(255,255,255,.7)}body.lp-dark .pfs-sm .p
 .lpx #x-diff.dx .cr>b:first-child{min-height:64px;display:flex;align-items:center;box-sizing:border-box}
 .lpx #x-diff.dx .cr .us{min-height:150px;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
 .lpx #x-diff.dx .cr:not(.ch0) .us:after{top:50%;bottom:auto;transform:translateY(-50%)}}
+
+/* 261226 슬로건·제작사례 카드·제작 과정 연결 */
+.kv-slogan{font-size:clamp(20px,2vw,27px);line-height:1.55;font-weight:400;letter-spacing:-.045em;color:#1B231F}.kv-slogan b{font-weight:800}
+#hero .kv-slogan br{display:inline}
+.pcx-more{display:inline-block;margin-top:14px;font-size:15.5px;font-weight:700;color:var(--accent);text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+.pfs-sm .pfs-row{gap:26px}.pfs-sm .pfs-c,.pfs-sm .pfs-c:hover{width:400px;border:0!important;border-radius:0;background:none;box-shadow:none;overflow:visible}
+.pfs-sm .pfs-v{height:300px;background:#fff;border:1px solid #E1E6E2;transition:border-color .25s,box-shadow .25s}
+.pfs-sm .pfs-c:hover .pfs-v{border-color:#17603C;box-shadow:0 24px 44px -26px rgba(15,74,45,.45)}
+.pfs-lg{position:absolute;left:22px;top:18px;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:900;letter-spacing:-.01em;color:#151A17}.pfs-lg img{width:20px;height:20px;border-radius:50%}
+.pfs-sm .pfs-v .pc{left:22px;top:50px;width:78%;border-radius:0;box-shadow:0 10px 34px rgba(20,30,25,.2)}
+.pfs-sm .pfs-v .mo{right:22px;top:122px;width:26%;border-radius:17px}
+.pfs-sm .pfs-c figcaption{padding:16px 6px 4px}.pfs-sm .pfs-c figcaption b{font-size:20px;font-weight:600;letter-spacing:-.05em}.pfs-sm .pfs-c figcaption span{display:block;font-size:15.5px;letter-spacing:-.03em;color:#7B857F;margin-top:3px}
+body.lp-dark .pfs-sm .pfs-c figcaption b{color:#fff}body.lp-dark .pfs-sm .pfs-c figcaption span{color:rgba(255,255,255,.66)}
+.pfs-sm .pfs-ar{top:132px}
+.pfs-sm .pfs-more a{border:1.5px solid #3E8A63;color:#14472E;background:linear-gradient(180deg,#fff 20%,#D9F0E3);font-size:18px;letter-spacing:-.04em;padding:16px 44px}.pfs-sm .pfs-more a:hover{background:#17603C;color:#fff}
+@media(max-width:600px){.kv-slogan{font-size:19px}.pfs-sm .pfs-row{gap:16px}.pfs-sm .pfs-c,.pfs-sm .pfs-c:hover{width:272px}.pfs-sm .pfs-v{height:206px}.pfs-lg{left:15px;top:12px;font-size:12.5px;gap:5px}.pfs-lg img{width:16px;height:16px}.pfs-sm .pfs-v .pc{left:15px;top:36px}.pfs-sm .pfs-v .mo{right:15px;top:82px;border-width:3px;border-radius:13px}.pfs-sm .pfs-c figcaption b{font-size:17px}.pfs-sm .pfs-c figcaption span{font-size:14px}.pfs-sm .pfs-ar{top:84px}.pfs-sm .pfs-more a{font-size:16px;padding:14px 34px}}
+@media(max-width:600px){#process .pcx-h h2{font-size:min(30px,7.5vw)}}
+#x-works .cz-h .lead b{color:#151A17;font-weight:700}
+/* 261226 슬라이드 플레이스·블로그 카드 (폭 기준 %라 휴대폰도 같은 배치) */
+.pfs-ty{position:absolute;right:5.5%;top:18px;font-size:13px;font-weight:700;color:#17603C;background:#E6F4EB;border-radius:99px;padding:3px 11px}
+.pfs-p3>img,.pfs-b3>img,.pfs-b3>div img,.pfs-b1>img{position:absolute;display:block;object-fit:cover;object-position:top;box-shadow:0 10px 30px rgba(20,30,25,.2)}
+.pfs-p3>img{width:44%;aspect-ratio:1}.pfs-p3>img:nth-of-type(1){left:5.5%;top:19%}.pfs-p3>img:nth-of-type(2){left:28%;top:29%}.pfs-p3>img:nth-of-type(3){left:50.5%;top:39%}
+.pfs-b3 .bn{left:5.5%;top:17%;width:89%;aspect-ratio:1300/539}
+.pfs-b3>div{position:absolute;left:9%;right:9%;top:60%;display:flex;gap:2.6%}.pfs-b3>div img{position:static;flex:1;min-width:0;aspect-ratio:1}
+.pfs-b1>img{left:5.5%;top:17%;width:89%;aspect-ratio:862/680}
+@media(max-width:600px){.pfs-ty{top:10px;font-size:11.5px;padding:2px 9px}}

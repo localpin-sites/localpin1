@@ -81,3 +81,5 @@
   function all() { forced(); run(); vk(); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', all); else all();
 })();
+/* 휴대폰 메뉴: 지금 페이지가 보이게 */
+(function(){const n=document.querySelector('header .svc-nav'),a=n&&n.querySelector('[aria-current]');if(a&&innerWidth<=600)n.scrollLeft=a.offsetLeft-n.offsetLeft-n.clientWidth/2+a.offsetWidth/2;})();

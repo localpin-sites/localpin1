@@ -27,7 +27,7 @@ if(still)q('.rv,.rev').forEach(function(e){e.classList.add('on')});else{var io=n
 f();
 var hb=$('.ham');function t(o){m.hidden=!o;hb.setAttribute('aria-expanded',o);hb.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');d.body.style.overflow=o?'hidden':'';f()}hb.onclick=function(){t(m.hidden)};m.onclick=function(e){if(e.target.closest('a'))t(false)};d.addEventListener('keydown',function(e){if(e.key=='Escape')t(false)});
 /* 작업물 영상: 화면에 보일 때만 튼다 */
-var vs=q('video'),off=still;var vo=new IntersectionObserver(function(a){a.forEach(function(e){var v=e.target;v._in=e.isIntersecting;if(v._in&&!off){if(!v.src)v.src=v.dataset.src;v.play().catch(function(){})}else v.pause()})},{rootMargin:'80px'});vs.forEach(function(v){v.muted=true;vo.observe(v)});
+var vs=q('video'),off=still;var vo=new IntersectionObserver(function(a){a.forEach(function(e){var v=e.target,r=e.intersectionRatio;if(r===0){v._in=false;v.pause();if(v.src)v.currentTime=0;return}if(!off&&!v.src)v.src=v.dataset.src;/* 절반쯤 보일 때 처음부터 재생 */if(r>=.45){v._in=true;if(!off)v.play().catch(function(){})}})},{threshold:[0,.01,.45]});vs.forEach(function(v){v.muted=true;vo.observe(v)});
 q('.vp').forEach(function(b){function l(){q('.vp').forEach(function(x){x.textContent=off?'영상 재생하기':'영상 멈추기';x.setAttribute('aria-pressed',off)})}l();b.onclick=function(){off=!off;l();vs.forEach(function(v){if(off)v.pause();else if(v._in){if(!v.src)v.src=v.dataset.src;v.play().catch(function(){})}})}});
 /* 구성 찾기: 부족한 곳만 골라 맞는 구성 하나를 보여 준다 */
 var plan='';try{plan=sessionStorage.lpPlan||''}catch(e){}

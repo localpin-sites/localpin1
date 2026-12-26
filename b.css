@@ -457,3 +457,5 @@ body.lpc-has .detail-rail{bottom:112px}
 }
 @media(max-width:900px){.x-solo ul{padding:0!important;margin:0!important}}
 .xm-nm em{white-space:nowrap}
+/* 261226 실제 제작 사례 세 칸 */
+@media(min-width:1000px){.wk3{grid-template-columns:repeat(3,minmax(0,1fr))}.wk3 .wk-shot{padding:14px 14px 0}.wk3 .wk-body{padding:18px 18px 20px;align-content:start;flex:1;grid-template-rows:repeat(6,auto) 1fr}.wk3 .wk-body>b{font-size:19px}.wk3 .wk-quote{font-size:14.5px}.wk3 .wk-why{font-size:14.5px}.wk3 .wk-body li{font-size:14px}.wk3 .wk-go{align-self:end}}
