@@ -6,14 +6,16 @@
  // 업종 탭: PC는 그 판까지 내려가고, 휴대폰은 옆으로 넘어감
  const topOf=i=>{let y=ps.getBoundingClientRect().top+scrollY;for(let j=0;j<i;j++)y+=P[j].offsetHeight+26;return y-86;};
  T.forEach((b,i)=>b.onclick=()=>{const bh=still?'auto':'smooth';wide()?scrollTo({top:topOf(i),behavior:bh}):ps.scrollTo({left:P[i].offsetLeft-(ps.clientWidth-P[i].offsetWidth)/2,behavior:bh});});
- // 큰 화면 속 홈페이지: 지금 보는 판만 첫 화면에서 1.6초 멈췄다가 내려감. 다른 판으로 넘어가면 첫 화면으로 되감음
+ // 큰 화면 속 홈페이지: 지금 보는 판만 첫 화면부터 바로 내려감. 다른 판으로 넘어가면 첫 화면으로 되감음
  let act=null;const im0=p=>p.querySelector('.pzz-scr img');
  const roll=p=>{const im=im0(p);if(p._a){p._a.cancel();p._a=null;}if(still||p!==act||!im.hasAttribute('data-roll')||!im.naturalWidth)return;
-  const d=im.offsetHeight-im.parentNode.clientHeight;if(d<20)return;const u=d*11+3200,h=1600/u;p._a=im.animate([{transform:'none'},{transform:'none',offset:h},{transform:`translateY(${-d}px)`,offset:1-h},{transform:`translateY(${-d}px)`}],{duration:u,direction:'alternate',iterations:Infinity,easing:'linear'});};
+  const d=im.offsetHeight-im.parentNode.clientHeight;if(d<20)return;const u=d*11+1300,h=100/u,g=1200/u;p._a=im.animate([{transform:'none'},{transform:'none',offset:h},{transform:`translateY(${-d}px)`,offset:1-g},{transform:`translateY(${-d}px)`}],{duration:u,direction:'alternate',iterations:Infinity,easing:'linear'});};
  const back=p=>{const im=im0(p);if(!p._a)return;const t=getComputedStyle(im).transform;p._a.cancel();p._a=null;if(t!=='none')im.animate([{transform:t},{transform:'none'}],{duration:500,easing:'ease-out'});};
- // 화면이 60% 넘게 보이면 시작, 가려지거나 벗어나면 첫 화면으로 되감음 (큰 모니터에서 두 판이 함께 보이면 가운데에 가까운 판만)
+ // 화면이 절반쯤 보이면 시작, 가려지거나 벗어나면 첫 화면으로 되감음 (큰 모니터에서 두 판이 함께 보이면 한 판만: 내려갈 때는 50px만 내려도 다음 판, 올라갈 때는 가운데에 가까운 판)
  const see=i=>{const r=P[i].querySelector('.pzz-scr').getBoundingClientRect(),nx=wide()&&P[i+1]?P[i+1].getBoundingClientRect().top:1e9;return(Math.min(r.bottom,innerHeight,nx)-Math.max(r.top,70))/r.height;};
- const play=k=>{const V=P.map((p,i)=>wide()||i===k?see(i):0);let n=null,d=1e9;P.forEach((p,i)=>{if(V[i]<.6)return;const r=p.getBoundingClientRect(),e=Math.abs((r.top+r.bottom-innerHeight)/2);if(e<d){d=e;n=p;}});
+ let ly=0;
+ const play=k=>{const V=P.map((p,i)=>wide()||i===k?see(i):0);let n=null,d=1e9;const up=scrollY<ly;ly=scrollY;
+  P.forEach((p,i)=>{if(V[i]<.45)return;if(wide()&&!up){if(!n||scrollY>=topOf(i-1)+50)n=p;return;}const r=p.getBoundingClientRect(),e=Math.abs((r.top+r.bottom-innerHeight)/2);if(e<d){d=e;n=p;}});
   if(!n&&act&&V[P.indexOf(act)]>=.3||n===act)return;const o=act;act=n;if(o)back(o);if(n)roll(n);};
  let q=0;const cur=()=>{q=0;let k=0;if(wide())P.forEach((p,i)=>{if(scrollY+innerHeight*.35>=topOf(i))k=i;});else{const c=ps.scrollLeft+ps.clientWidth/2;let d=1e9;P.forEach((p,i)=>{const e=Math.abs(p.offsetLeft+p.offsetWidth/2-c);if(e<d){d=e;k=i;}});}mark(k);play(k);};
  const ask=()=>{if(!q)q=requestAnimationFrame(cur);};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);ps.addEventListener('scroll',ask,{passive:true});
