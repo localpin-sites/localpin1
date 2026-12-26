@@ -445,3 +445,7 @@ html.hold .lpx #x-story .fv-k{font-size:11.5px}
 @media(max-width:600px){#pfs.pfs-sm{padding:8px 0 56px}.pfs-sm .pfs-c{width:220px}.pfs-sm .pfs-v{height:150px}.pfs-sm .pfs-ar{top:58px}.pfs-sm .pfs-h p{font-size:14.5px}}
 body.lp-dark .pfs-sm .pfs-h p{color:rgba(255,255,255,.7)}body.lp-dark .pfs-sm .pfs-k{color:#5FE39A}
 .lpx .kks-go{text-align:center;margin-top:18px}.lpx .kks-go a{color:#5FE39A;font-weight:800;text-decoration:none;border-bottom:1.5px solid #5FE39A;padding-bottom:3px}
+@media(max-width:860px){.lpx #x-diff.dx .cr{align-content:start;align-items:stretch}
+.lpx #x-diff.dx .cr>b:first-child{min-height:64px;display:flex;align-items:center;box-sizing:border-box}
+.lpx #x-diff.dx .cr .us{min-height:150px;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
+.lpx #x-diff.dx .cr:not(.ch0) .us:after{top:50%;bottom:auto;transform:translateY(-50%)}}
