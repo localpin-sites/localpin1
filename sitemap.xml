@@ -9,4 +9,6 @@
   <url><loc>https://localpinbrand.com/guide.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://localpinbrand.com/searchad.html</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://localpinbrand.com/care.html</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://localpinbrand.com/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://localpinbrand.com/process.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>

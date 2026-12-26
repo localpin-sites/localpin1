@@ -1,0 +1,81 @@
+/* 지금 홈페이지에서 그대로 가져온 구간: 완성도 배너(.pband)·신청 구간(.gift·.fm) — 2026-12-23 대표님 요청 */
+#contact.cta{background:#0B1F15;color:#D5E4DB}#contact .wrap{max-width:1100px;margin:0 auto;padding:0 24px}.pband .wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.cta{background:var(--accent-2);text-align:center;color:#CFE3D7}
+.cta h2{color:#fff;font-size:38px}
+.cta p{margin:14px 0 30px;font-size:18px}
+.cta small{display:block;margin-top:18px;font-size:13px;opacity:.7}
+@media(max-width:900px){.cta h2{font-size:25px}.cta p{font-size:15.5px}}
+.gift{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;text-align:left}
+.gift-k{display:inline-block;font-size:13.5px;font-weight:800;color:#10301F;background:#D8F56A;padding:7px 15px;border-radius:999px}
+.cta .gift h2{font-size:clamp(28px,3.4vw,40px);margin:18px 0 10px;line-height:1.25}
+.cta .gift p{margin:0 0 24px;font-size:16.5px}
+.gift-list{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:10px}
+.gift-list li{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:16px 20px}
+.gift-list i{flex:0 0 34px;height:34px;border-radius:50%;background:#5FE39A;color:#0B2A1B;font-style:normal;font-weight:800;display:grid;place-items:center}
+.gift-list b{display:block;color:#fff;font-size:17.5px}
+.gift-list span{display:block;font-size:14px;line-height:1.55;color:#B9CDC2;margin-top:2px}
+.gift-img{margin:0;justify-self:center;transform:rotate(2deg)}
+.gift-img img{display:block;width:100%;max-width:340px;border-radius:16px;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.gift-img figcaption{font-size:12.5px;color:#8FA99B;text-align:center;margin-top:14px;transform:rotate(-2deg)}
+@media(max-width:900px){.gift{grid-template-columns:1fr;gap:30px}.gift-img img{max-width:240px}.gift-list li{padding:14px 16px}.gift-list b{font-size:16px}}
+.dk .cta{background:radial-gradient(700px 300px at 50% 0,rgba(45,190,116,.35),transparent 70%),#07120C}
+.sec-head h2,.cta h2,.hf-hero h1{text-wrap:wrap}
+.gift{align-items:start}
+.fm{background:#fff;border-radius:24px;padding:28px 28px 24px;color:var(--text);box-shadow:0 30px 80px rgba(0,0,0,.4);display:grid;gap:14px;text-align:left}
+.fm h3{font-size:20px;color:var(--ink)}
+.cta .fm p{margin:0}
+.fm-req{font-size:13px;color:#C24A35}
+.fm label{display:grid;gap:6px;font-size:13.5px;font-weight:700;color:var(--ink)}
+.fm label small{font-weight:500;color:var(--muted);font-size:12px;display:inline}
+.fm input:not([type=checkbox]),.fm select,.fm textarea{font:400 15px var(--f);padding:13px 14px;border:1px solid #D9DFDB;border-radius:12px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
+.fm-2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fm-pick{border:2px solid var(--accent);border-radius:14px;padding:14px 16px;display:grid;gap:3px}
+.fm-pick small{font-size:12px;font-weight:700;color:var(--accent)}
+.fm-pick b{font-size:15px;color:var(--ink)}
+.fm-pick span{font-size:12.5px;color:var(--muted)}
+.fm label.fm-agree{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--muted);line-height:1.55}
+.fm-agree input{margin-top:3px;flex:0 0 auto}
+.fm .btn{width:100%;border:0;cursor:pointer}
+.cta .fm .fm-note{font-size:12.5px;color:var(--muted);text-align:center}
+@media(max-width:1000px){.fm{padding:22px 18px}.fm-2{grid-template-columns:1fr}}
+.cta .fm{--ink:#14171D;--text:#303338;--muted:#5B626C;--line:#E6EAE7;--accent:#17603C;color:#303338}
+.cta .fm h3,.cta .fm label{color:#14171D}
+.cta .fm label small,.cta .fm-agree,.cta .fm .fm-note{color:#5B626C}
+.cta .fm select{color:#14171D}
+.cta .fm .btn-primary{background:#17603C;color:#fff;box-shadow:none}
+.fm label:not(.fm-agree){display:block}
+.fm label small{margin-left:4px}
+.fm label:not(.fm-agree)>input,.fm label>select,.fm label>textarea{display:block;margin-top:6px}
+.fm .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.fm .fm-err{background:#FDECEA;color:#A8321F;border-radius:10px;padding:10px 14px;font-size:13.5px}
+.fm .fm-area{background:#FFF6E5;color:#8A5A00;border-radius:10px;padding:10px 14px;font-size:13.5px}
+.fm .fm-pick{position:relative}
+.fm .fm-pick button{position:absolute;top:10px;right:12px;border:1px solid #D9DFDB;background:#fff;border-radius:999px;font:600 12px var(--f);padding:3px 10px;cursor:pointer;color:#5B626C}
+.fm .fm-pick b{padding-right:48px}
+.fm .result{border-radius:12px;padding:14px 16px;font-size:14.5px;line-height:1.6;display:grid;gap:6px}
+.fm .result.ok{background:#E9F7EF;color:#0F4A2D}
+.fm .result.pending{background:#FFF6E5;color:#6B4700}
+.fm .result pre{white-space:pre-wrap;font-size:12.5px;background:#fff;border-radius:8px;padding:10px;margin:0}
+.fm .btn[disabled]{opacity:.6}
+.fm [hidden],[hidden]{display:none!important}
+.gift-dl h2{font-size:clamp(30px,3.4vw,44px);letter-spacing:-.045em;margin:0 0 10px;line-height:1.2}
+.gift-dl-s{font-size:clamp(18px,1.7vw,22px);font-weight:800;color:inherit;margin:0;letter-spacing:-.03em}
+.gift-dl{padding-bottom:26px;margin-bottom:24px;border-bottom:1px solid rgba(255,255,255,.14)}
+.gift-dl-t{font-size:15.5px;line-height:1.75;opacity:.85;margin:0 0 22px}
+.gift-dl-l{font-size:13px;font-weight:800;color:#D8F56A;letter-spacing:-.01em;margin:0 0 12px}
+.fm-time{display:inline-flex;align-self:flex-start;width:fit-content;align-items:center;gap:7px;background:#17402C;color:#fff;font-size:13px;font-weight:800;padding:9px 15px;border-radius:9px;margin-bottom:14px}
+.fm-time svg{width:16px;height:16px}
+
+#f .msg{margin:10px 0 0;font-size:14px;color:#1B6B43;font-weight:600}#f .msg:empty{display:none}#f .btn{width:100%}
+
+.pband{position:relative;overflow:hidden;background:#05090A;color:#fff;padding:120px 0;isolation:isolate}
+.pband-bg{position:absolute;inset:-20% -10%;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;transform:rotate(-8deg);z-index:-2;animation:pbandMv 40s linear infinite alternate}
+.pband-bg img{width:100%;border-radius:12px;opacity:.55;filter:saturate(.8)}
+.pband::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(3,7,5,.94) 0%,rgba(3,7,5,.82) 45%,rgba(3,7,5,.55) 100%)}
+@keyframes pbandMv{to{transform:rotate(-8deg) translateY(-12%)}}
+.pband h2{font-size:clamp(28px,3.8vw,50px);line-height:1.3;letter-spacing:-.045em;font-weight:300;margin:0 0 20px;color:#fff}.pband h2 b{font-weight:800}
+.pband p{margin:0;font-size:16px;color:#C3CEC8}
+@media(max-width:600px){.pband{padding:80px 0}.pband-bg{grid-template-columns:repeat(2,1fr)}.pband h2{font-size:25px}.pband p{font-size:14.5px}}
+@media(prefers-reduced-motion:reduce){.pband-bg{animation:none}}
+/* 2026-12-23 신청서 줄임: 휴대폰도 두 칸씩 */
+@media(max-width:600px){#f .fm-2{display:grid;grid-template-columns:1fr 1fr;gap:10px}#f .fm-2 input,#f .fm-2 select{min-width:0;width:100%}#f label small{display:block;margin-top:2px}}
