@@ -9,7 +9,7 @@
  // 큰 화면 속 홈페이지: 지금 보는 판만 첫 화면부터 바로 내려감. 다른 판으로 넘어가면 첫 화면으로 되감음
  let act=null;const im0=p=>p.querySelector('.pzz-scr img');
  const roll=p=>{const im=im0(p);if(p._a){p._a.cancel();p._a=null;}if(still||p!==act||!im.hasAttribute('data-roll')||!im.naturalWidth)return;
-  const d=im.offsetHeight-im.closest('.pzz-scr').clientHeight;if(d<20)return;const u=d*11+1300,h=100/u,g=1200/u;p._a=im.animate([{transform:'none'},{transform:'none',offset:h},{transform:`translateY(${-d}px)`,offset:1-g},{transform:`translateY(${-d}px)`}],{duration:u,direction:'alternate',iterations:Infinity,easing:'linear'});};
+  const d=im.offsetHeight-im.closest('.pzz-scr').clientHeight;if(d<20)return;const u=d*(wide()?11:13.75)+1300,h=100/u,g=1200/u;p._a=im.animate([{transform:'none'},{transform:'none',offset:h},{transform:`translateY(${-d}px)`,offset:1-g},{transform:`translateY(${-d}px)`}],{duration:u,direction:'alternate',iterations:Infinity,easing:'linear'});};
  const back=p=>{const im=im0(p);if(!p._a)return;const t=getComputedStyle(im).transform;p._a.cancel();p._a=null;if(t!=='none')im.animate([{transform:t},{transform:'none'}],{duration:500,easing:'ease-out'});};
  // 화면이 절반쯤 보이면 시작, 가려지거나 벗어나면 첫 화면으로 되감음 (큰 모니터에서 두 판이 함께 보이면 한 판만: 내려갈 때는 50px만 내려도 다음 판, 올라갈 때는 가운데에 가까운 판)
  const see=i=>{const r=P[i].querySelector('.pzz-scr').getBoundingClientRect(),nx=wide()&&P[i+1]?P[i+1].getBoundingClientRect().top:1e9;return(Math.min(r.bottom,innerHeight,nx)-Math.max(r.top,70))/r.height;};
