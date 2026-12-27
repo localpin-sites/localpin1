@@ -181,3 +181,6 @@ main[data-pg=cart]:not([hidden])~.bar{display:none!important}
 
 /* 2026-12-23 대표님: 휴대폰 채널 카드 4장(플레이스·블로그·검색광고·홈페이지)을 간격 그대로 20px 위로 */
 @media(max-width:860px){#merge .pr{translate:0 -20px}}
+
+/* 261227 내려 볼 때 아래 버튼 숨김(svc.js) */
+.bar.m-off{transform:translateY(120px)!important}

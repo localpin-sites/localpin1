@@ -27,7 +27,10 @@ function toTop() {
   document.querySelector("header.top")?.scrollIntoView({ block: "start", behavior: "instant" });
 }
 toTop();
-addEventListener("load", toTop);
+// 다 뜨기 전에 손님이 먼저 움직였으면(손가락·휠·키·클릭) 맨 위로 되돌리지 않습니다.
+let moved = false;
+["touchstart", "wheel", "keydown", "pointerdown"].forEach(k => addEventListener(k, () => { moved = true; }, { passive: true, once: true }));
+addEventListener("load", () => { if (!moved) toTop(); });
 addEventListener("pageshow", e => { if (e.persisted) toTop(); });
 
 $$(".cfg-place").forEach(el => { if (LINKS.PLACE_URL) el.href = LINKS.PLACE_URL; else el.hidden = true; });

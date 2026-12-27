@@ -94,3 +94,23 @@
 header .nav a,header .svc-nav a{white-space:nowrap}
 @media(min-width:861px) and (max-width:1180px){header .nav a,header .svc-nav a,header.top.fl .nav a{font-size:13.5px;padding:8px 8px}}
 @media(min-width:861px) and (max-width:1000px){header .nav a,header .svc-nav a,header.top.fl .nav a{font-size:12.5px;padding:8px 5px;letter-spacing:-.05em}header .svc-nav{gap:0}header .btn-sm{font-size:12.5px;padding-left:12px;padding-right:12px}}
+
+/* 261227 아래 고정 버튼: 내려 볼 때 숨김(m.js), 높이·밑줄 정리 */
+@media(max-width:700px){
+ .x-mbar,.mbar[class],.dock{transition:transform .28s cubic-bezier(.2,.7,.2,1)}
+ .x-mbar.m-off,.mbar.m-off,.dock.m-off{transform:translateY(110%)}
+ .x-mbar a,.mbar a{text-decoration:none!important}
+ .x-mbar{padding-top:8px;padding-bottom:calc(8px + env(safe-area-inset-bottom))}.x-mbar a{padding-top:12px;padding-bottom:12px}
+}
+@media(prefers-reduced-motion:reduce){.x-mbar,.mbar[class],.dock{transition:none}}
+/* 261227 실제 제작 사례 카드: 휴대폰 한 화면에 들어오게 (화면에 이미 보이는 문구·업종 줄은 뺌) */
+@media(max-width:600px){
+ #work-examples .wk-kind,#work-examples .wk-quote{display:none}
+ #work-examples .wk-shot{padding:10px 10px 0}#work-examples .wk-shot img{aspect-ratio:760/435}#work-examples .wk-bar{padding:6px 10px}
+ #work-examples .wk-body{padding:14px 16px 16px;gap:7px;flex:1;align-content:start;grid-template-rows:auto auto auto auto 1fr}
+ #work-examples .wk-body .chip{font-size:12.5px;padding:4px 10px}
+ #work-examples .wk-body>b{font-size:19px}
+ #work-examples .wk-why{font-size:14.5px;line-height:1.55}
+ #work-examples .wk-body ul{margin:2px 0 0;gap:3px}#work-examples .wk-body li{font-size:13.5px;line-height:1.5;padding-left:19px;letter-spacing:-.03em}
+ #work-examples .wk-go{margin-top:4px;align-self:end}
+}
