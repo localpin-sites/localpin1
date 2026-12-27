@@ -475,3 +475,7 @@ body.lp-dark .pfs-sm .pfs-c figcaption b{color:#fff}body.lp-dark .pfs-sm .pfs-c 
 .pfs-b3>div{position:absolute;left:9%;right:9%;top:60%;display:flex;gap:2.6%}.pfs-b3>div img{position:static;flex:1;min-width:0;aspect-ratio:1}
 .pfs-b1>img{left:5.5%;top:17%;width:89%;aspect-ratio:862/680}
 @media(max-width:600px){.pfs-ty{top:10px;font-size:11.5px;padding:2px 9px}}
+
+/* 261227 휴대폰 WHAT YOU GET: 안 보이던 굵은 글씨 밝게, 설명 상자 양옆 여백 */
+.lpx .fv-hd .lead b{color:#fff}
+@media(max-width:860px){.lpx .fv-l>li .fv-d{margin-left:14px;margin-right:14px}}

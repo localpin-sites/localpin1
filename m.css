@@ -143,3 +143,11 @@ header .nav a,header .svc-nav a{white-space:nowrap}
  #channels .chc li{text-wrap:balance}
 }
 @media(max-width:700px){.lpc.m-off:not(.open){transform:translateY(110%)}}
+
+/* 261227d 메인 첫 화면: 배너를 아래 고정 버튼 바로 위 문장까지 채움(머리글 100 + 문장 한 줄 자리 65 + 고정 버튼 73) */
+@media(max-width:600px){
+ #hero.kv{min-height:calc(100svh - 238px);padding-top:32px!important;padding-bottom:32px!important}
+ #hero .kv-plane{width:max(1150px,170svh)}
+ #promise{padding-top:26px!important}
+ #promise .pm-line{font-size:min(22px,5.4vw);line-height:36px}
+}

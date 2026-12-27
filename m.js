@@ -87,7 +87,7 @@
 /* 261227 아래 고정 버튼: 내려 볼 때는 비켜나고, 살짝 올리면 다시 나옴 */
 (function(){if(!matchMedia('(max-width:700px)').matches)return;var Q='.x-mbar,.mbar,.dock,.lpc',B=document.querySelectorAll('.x-mbar,.mbar,.dock');var y=scrollY,s=0,q=0;
  function set(h){document.querySelectorAll(Q).forEach(function(b){b.classList.toggle('m-off',h);});}
- addEventListener('scroll',function(){if(q)return;q=requestAnimationFrame(function(){q=0;var n=Math.max(0,scrollY),d=n-y;y=n;if(!d)return;s=(d>0)===(s>0)?s+d:d;if(n<200||n+innerHeight>document.documentElement.scrollHeight-60)set(false);else if(s>24)set(true);else if(s<-24)set(false);});},{passive:true});
+ addEventListener('scroll',function(){if(q)return;q=requestAnimationFrame(function(){q=0;var n=Math.max(0,scrollY),d=n-y;y=n;if(!d)return;if(d<0&&Date.now()-(window.lpHold||0)<200)return;s=(d>0)===(s>0)?s+d:d;if(n<200||n+innerHeight>document.documentElement.scrollHeight-60)set(false);else if(s>24)set(true);else if(s<-24)set(false);});},{passive:true});
  document.addEventListener('lpcart',function(){set(false);});
  B.forEach(function(b){b.addEventListener('focusin',function(){set(false);});});
 })();
