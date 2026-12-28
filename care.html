@@ -177,7 +177,7 @@
 <script src="motion.js?v=261214b"></script>
 <!-- 네이버 애널리틱스 -->
 <script src="https://wcs.pstatic.net/wcslog.js"></script>
-<script>if(!wcs_add) var wcs_add = {}; wcs_add["wa"] = "d4ee1384679c6"; if(window.wcs) { wcs_do(); }</script>
+<script>if(!wcs_add) var wcs_add = {}; wcs_add["wa"] = "d4ee1384679c6"; try{if(location.search.indexOf("nolog")>-1)localStorage.setItem("lpNoLog","1")}catch(e){}if(window.wcs&&/(^|\.)localpinbrand\.com$/.test(location.hostname)&&!navigator.webdriver&&!(function(){try{return localStorage.getItem("lpNoLog")}catch(e){return 0}})()){wcs_do();}</script>
 <div class="x-mbar"><a class="x-g" href="#matrix">관리 비교</a><a href="./?pick=growthHome#contact">관리 상담 신청</a></div>
 <script>
 document.querySelectorAll('.x-pf-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.x-pf-tabs button').forEach(x=>x.classList.toggle('x-on',x===b));const f=b.dataset.f;document.querySelectorAll('.x-pf').forEach(p=>p.hidden=!(f==='all'||p.dataset.c===f));});
