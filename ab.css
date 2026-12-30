@@ -106,3 +106,5 @@
 .ab-docs .pp{height:150px;padding:14px 18px 0}.ab-docs .tx{padding:4px 18px 18px}.ab-docs h3{font-size:17px}.ab-docs p{font-size:14px}
 .ab-pr{margin-top:14px}.ab-pr li{padding:12px 12px;align-items:center}.ab-pr b+span{display:none}
 }@media(max-width:380px){.ab-pr li{padding:11px 9px;gap:7px}.ab-pr li::before{flex-basis:16px;height:16px}.ab-pr b{font-size:13px;letter-spacing:-.03em;white-space:nowrap}}
+/* 플레이스 대표 이미지: 넓은 화면에서 양옆이 잘리지 않게 (2026-12-30) */
+@media(min-width:761px){img.fit-top{object-fit:contain!important;object-position:top;background:#0F766E}}
